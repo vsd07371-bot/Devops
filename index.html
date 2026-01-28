@@ -1,0 +1,2449 @@
+<!DOCTYPE html>
+<!-- saved from url=(0043)https://gist.github.com/search?q=index.html -->
+<html lang="en" data-color-mode="auto" data-light-theme="light" data-dark-theme="dark" data-a11y-animated-images="system" data-a11y-link-underlines="true" class="js-focus-visible" data-js-focus-visible="" data-turbo-loaded=""><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><style type="text/css">.turbo-progress-bar {
+  position: fixed;
+  display: block;
+  top: 0;
+  left: 0;
+  height: 3px;
+  background: #0076ff;
+  z-index: 2147483647;
+  transition:
+    width 300ms ease-out,
+    opacity 150ms 150ms ease-in;
+  transform: translate3d(0, 0, 0);
+}
+</style><style>
+:root {
+  --fontStack-monospace: "Monaspace Neon", ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace !important;
+}
+</style>
+
+
+
+
+  
+    
+  <link rel="dns-prefetch" href="https://github.githubassets.com/">
+  <link rel="dns-prefetch" href="https://avatars.githubusercontent.com/">
+  <link rel="dns-prefetch" href="https://github-cloud.s3.amazonaws.com/">
+  <link rel="dns-prefetch" href="https://user-images.githubusercontent.com/">
+  <link rel="preconnect" href="https://github.githubassets.com/" crossorigin="">
+  <link rel="preconnect" href="https://avatars.githubusercontent.com/">
+
+  
+
+  <link crossorigin="anonymous" media="all" rel="stylesheet" href="./index_files/light-dac525bbd821.css"><link crossorigin="anonymous" media="all" rel="stylesheet" href="./index_files/dark-784387e86ac0.css"><link data-color-theme="light_high_contrast" crossorigin="anonymous" media="all" rel="stylesheet" data-href="https://github.githubassets.com/assets/light_high_contrast-56ccf4057897.css"><link data-color-theme="light_colorblind" crossorigin="anonymous" media="all" rel="stylesheet" data-href="https://github.githubassets.com/assets/light_colorblind-0e24752a7d2b.css"><link data-color-theme="light_colorblind_high_contrast" crossorigin="anonymous" media="all" rel="stylesheet" data-href="https://github.githubassets.com/assets/light_colorblind_high_contrast-412af2517363.css"><link data-color-theme="light_tritanopia" crossorigin="anonymous" media="all" rel="stylesheet" data-href="https://github.githubassets.com/assets/light_tritanopia-6186e83663dc.css"><link data-color-theme="light_tritanopia_high_contrast" crossorigin="anonymous" media="all" rel="stylesheet" data-href="https://github.githubassets.com/assets/light_tritanopia_high_contrast-9d33c7aea2e7.css"><link data-color-theme="dark_high_contrast" crossorigin="anonymous" media="all" rel="stylesheet" data-href="https://github.githubassets.com/assets/dark_high_contrast-79bd5fd84a86.css"><link data-color-theme="dark_colorblind" crossorigin="anonymous" media="all" rel="stylesheet" data-href="https://github.githubassets.com/assets/dark_colorblind-75db11311555.css"><link data-color-theme="dark_colorblind_high_contrast" crossorigin="anonymous" media="all" rel="stylesheet" data-href="https://github.githubassets.com/assets/dark_colorblind_high_contrast-f2c1045899a2.css"><link data-color-theme="dark_tritanopia" crossorigin="anonymous" media="all" rel="stylesheet" data-href="https://github.githubassets.com/assets/dark_tritanopia-f46d293c6ff3.css"><link data-color-theme="dark_tritanopia_high_contrast" crossorigin="anonymous" media="all" rel="stylesheet" data-href="https://github.githubassets.com/assets/dark_tritanopia_high_contrast-e4b5684db29d.css"><link data-color-theme="dark_dimmed" crossorigin="anonymous" media="all" rel="stylesheet" data-href="https://github.githubassets.com/assets/dark_dimmed-72c58078e707.css"><link data-color-theme="dark_dimmed_high_contrast" crossorigin="anonymous" media="all" rel="stylesheet" data-href="https://github.githubassets.com/assets/dark_dimmed_high_contrast-956cb5dfcb85.css">
+
+  <style type="text/css">
+    :root {
+      --tab-size-preference: 4;
+    }
+
+    pre, code {
+      tab-size: var(--tab-size-preference);
+    }
+  </style>
+
+    <link crossorigin="anonymous" media="all" rel="stylesheet" href="./index_files/primer-primitives-c37d781e2da5.css">
+    <link crossorigin="anonymous" media="all" rel="stylesheet" href="./index_files/primer-dc3bfaf4b78e.css">
+    <link crossorigin="anonymous" media="all" rel="stylesheet" href="./index_files/global-b1fb78ab3bda.css">
+    <link crossorigin="anonymous" media="all" rel="stylesheet" href="./index_files/github-6d0965b43add.css">
+  
+
+  
+
+  <script type="application/json" id="client-env">{"locale":"en","featureFlags":["a11y_status_checks_ruleset","action_yml_language_service","actions_custom_images_public_preview_visibility","actions_custom_images_storage_billing_ui_visibility","actions_enable_snapshot_keyword","actions_image_version_event","actions_workflow_language_service","actions_workflow_language_service_allow_case_function","agent_session_retry_fetch_capi_on_401","alternate_user_config_repo","api_insights_show_missing_data_banner","arianotify_comprehensive_migration","billing_hard_budget_limits_for_licenses","billing_ui_budget_pagination_enabled","codespaces_prebuild_region_target_update","coding_agent_model_selection","contentful_lp_footnotes","copilot_3p_agent_hovercards","copilot_agent_sessions_alive_updates","copilot_agent_task_list_v2","copilot_agent_tasks_btn_code_nav","copilot_agent_tasks_btn_code_view","copilot_agent_tasks_btn_code_view_lines","copilot_agent_tasks_btn_repo","copilot_agents_blankslate_mem_requests","copilot_api_agentic_issue_marshal_yaml","copilot_ask_mode_dropdown","copilot_capi_error_response_telemetry","copilot_chat_agents_empty_state","copilot_chat_attach_multiple_images","copilot_chat_clear_model_selection_for_default_change","copilot_chat_disable_model_picker_while_streaming","copilot_chat_file_redirect","copilot_chat_input_commands","copilot_chat_opening_thread_switch","copilot_chat_reduce_quota_checks","copilot_chat_search_bar_redirect","copilot_chat_selection_attachments","copilot_chat_vision_in_claude","copilot_chat_vision_preview_gate","copilot_coding_agent_task_response","copilot_custom_copilots","copilot_custom_copilots_feature_preview","copilot_duplicate_thread","copilot_extensions_hide_in_dotcom_chat","copilot_extensions_removal_on_marketplace","copilot_features_raycast_logo","copilot_file_block_ref_matching","copilot_ftp_hyperspace_upgrade_prompt","copilot_icebreakers_experiment_dashboard","copilot_icebreakers_experiment_hyperspace","copilot_immersive_job_result_preview","copilot_immersive_structured_model_picker","copilot_immersive_task_hyperlinking","copilot_immersive_task_within_chat_thread","copilot_issue_list_show_more","copilot_mc_cli_resume_any_users_task","copilot_org_policy_page_focus_mode","copilot_pipes_code_nodes","copilot_pipes_github_graphql_nodes","copilot_premium_request_quotas","copilot_redirect_header_button_to_agents","copilot_security_alert_assignee_options","copilot_share_active_subthread","copilot_spaces_ga","copilot_spaces_individual_policies_ga","copilot_spark_empty_state","copilot_spark_handle_nil_friendly_name","copilot_stable_conversation_view","copilot_swe_agent_progress_commands","copilot_swe_agent_use_subagents","copilot_unconfigured_is_inherited","custom_properties_consolidate_default_value_input","custom_properties_split_properties_editing_page","dashboard_lists_max_age_filter","dashboard_universe_2025","dashboard_universe_2025_feedback_dialog","dom_node_counts","enterprise_ai_controls","failbot_ignore_503_for_anonymous_users","failbot_report_error_react_apps_on_page","fgpat_permissions_selector_redesign","flex_cta_groups_mvp","global_nav_react","hide_groups_list_for_few_groups","hyperspace_2025_logged_out_batch_1","initial_per_page_pagination_updates","issue_fields_compact_view","issue_fields_global_search","issue_fields_report_usage","issue_fields_timeline_events","issues_cache_operation_timeout","issues_cca_assign_actor_with_agent","issues_expanded_file_types","issues_lazy_load_comment_box_suggestions","issues_preheating_dependency_issues","issues_preheating_issue_row","issues_preheating_main","issues_preheating_memex","issues_preheating_parent_issue","issues_preheating_secondary","issues_preheating_sub_issues","issues_preheating_timeline_issues","issues_react_auto_retry_on_error","issues_react_bots_timeline_pagination","issues_react_chrome_container_query_fix","issues_react_client_side_caching_analytics","issues_react_client_side_caching_cb","issues_react_custom_hpc_metric","issues_react_extended_preheat_analytics","issues_react_include_bots_in_pickers","issues_react_prohibit_title_fallback","issues_react_safari_scroll_preservation","issues_react_turbo_cache_navigation","issues_react_ui_feedback","issues_react_use_turbo_for_cross_repo_navigation","issues_report_sidebar_interactions","lifecycle_label_name_updates","loops_service_graphql_execution","marketing_pages_search_explore_provider","memex_default_issue_create_repository","memex_display_button_config_menu","memex_grouped_by_edit_route","memex_live_update_hovercard","memex_mwl_filter_field_delimiter","memex_roadmap_drag_style","mission_control_retry_on_401","mission_control_use_body_html","open_agent_session_in_vscode_insiders","open_agent_session_in_vscode_stable","pr_sfv_new_diff_fetch","primer_react_css_has_selector_perf","projects_assignee_max_limit","prs_conversations_react_split","pull_request_files_accurate_size_estimates","pull_request_files_changed_opt_out_notice","pull_request_files_changelog_link","pull_request_files_virtualization","react_quality_profiling","repos_insights_remove_new_url","repository_suggester_elastic_search","ruleset_deletion_confirmation","sample_network_conn_type","session_logs_ungroup_reasoning_text","site_calculator_actions_2025","site_features_copilot_universe","site_homepage_collaborate_video","spark_prompt_secret_scanning","spark_server_connection_status","suppress_non_representative_vitals","swe_agent_member_requests","swe_agent_member_requests_agent_panel","viewscreen_sandbox","webp_support","workbench_store_readonly"],"login":"vsd07371-bot","copilotApiOverrideUrl":"https://api.individual.githubcopilot.com"}</script>
+<script crossorigin="anonymous" type="module" src="./index_files/wp-runtime-5152b4ce7b06.js.download" defer="defer"></script>
+<script crossorigin="anonymous" type="module" src="./index_files/6488-6dac972ad892.js.download" defer="defer"></script>
+<script crossorigin="anonymous" type="module" src="./index_files/78298-4461f83ccb79.js.download" defer="defer"></script>
+<script crossorigin="anonymous" type="module" src="./index_files/82075-733bf2915f42.js.download" defer="defer"></script>
+<script crossorigin="anonymous" type="module" src="./index_files/environment-266558b458a2.js.download" defer="defer"></script>
+<script crossorigin="anonymous" type="module" src="./index_files/97068-cd18eb038c94.js.download" defer="defer"></script>
+<script crossorigin="anonymous" type="module" src="./index_files/43784-56ff5e06fc38.js.download" defer="defer"></script>
+<script crossorigin="anonymous" type="module" src="./index_files/4712-4012ead9381a.js.download" defer="defer"></script>
+<script crossorigin="anonymous" type="module" src="./index_files/81028-196a2b669444.js.download" defer="defer"></script>
+<script crossorigin="anonymous" type="module" src="./index_files/19681-01119aa85035.js.download" defer="defer"></script>
+<script crossorigin="anonymous" type="module" src="./index_files/91853-1d514452fb18.js.download" defer="defer"></script>
+<script crossorigin="anonymous" type="module" src="./index_files/78143-a5078efd9ce0.js.download" defer="defer"></script>
+<script crossorigin="anonymous" type="module" src="./index_files/3042-4e8e39856f05.js.download" defer="defer"></script>
+<script crossorigin="anonymous" type="module" src="./index_files/github-elements-b7722d872625.js.download" defer="defer"></script>
+<script crossorigin="anonymous" type="module" src="./index_files/element-registry-a03bc345ac14.js.download" defer="defer"></script>
+<script crossorigin="anonymous" type="module" src="./index_files/react-core-4d236a1585fc.js.download" defer="defer"></script>
+<script crossorigin="anonymous" type="module" src="./index_files/react-lib-ef9414370f2a.js.download" defer="defer"></script>
+<script crossorigin="anonymous" type="module" src="./index_files/90780-00ac8bf051f5.js.download" defer="defer"></script>
+<script crossorigin="anonymous" type="module" src="./index_files/28546-373396140b52.js.download" defer="defer"></script>
+<script crossorigin="anonymous" type="module" src="./index_files/17688-d822812c31fd.js.download" defer="defer"></script>
+<script crossorigin="anonymous" type="module" src="./index_files/83770-3bb3fa8c5ff8.js.download" defer="defer"></script>
+<script crossorigin="anonymous" type="module" src="./index_files/7332-28215e4d6136.js.download" defer="defer"></script>
+<script crossorigin="anonymous" type="module" src="./index_files/70191-2ff8c1780a1e.js.download" defer="defer"></script>
+<script crossorigin="anonymous" type="module" src="./index_files/66721-c8f8022fe832.js.download" defer="defer"></script>
+<script crossorigin="anonymous" type="module" src="./index_files/51519-2093a99df21e.js.download" defer="defer"></script>
+<script crossorigin="anonymous" type="module" src="./index_files/62941-12ac274b4455.js.download" defer="defer"></script>
+<script crossorigin="anonymous" type="module" src="./index_files/87875-9d0cf8c3e6d5.js.download" defer="defer"></script>
+<script crossorigin="anonymous" type="module" src="./index_files/96384-7e8820028ca6.js.download" defer="defer"></script>
+<script crossorigin="anonymous" type="module" src="./index_files/19718-9f5f984a64d0.js.download" defer="defer"></script>
+<script crossorigin="anonymous" type="module" src="./index_files/behaviors-046a7d28b7fc.js.download" defer="defer"></script>
+<script crossorigin="anonymous" type="module" src="./index_files/37911-925bc4afa4f7.js.download" defer="defer"></script>
+<script crossorigin="anonymous" type="module" src="./index_files/notifications-global-376507b60942.js.download" defer="defer"></script>
+  
+  <script crossorigin="anonymous" type="module" src="./index_files/5017-9f55e53df861.js.download" defer="defer"></script>
+<script crossorigin="anonymous" type="module" src="./index_files/55526-7849c8b38bbe.js.download" defer="defer"></script>
+<script crossorigin="anonymous" type="module" src="./index_files/gist-4706dddbaafb.js.download" defer="defer"></script>
+
+
+  <title>Search · index.html</title>
+
+
+
+  <meta name="route-pattern" content="/search(.:format)" data-turbo-transient="">
+  <meta name="route-controller" content="gists_searches" data-turbo-transient="">
+  <meta name="route-action" content="show" data-turbo-transient="">
+  <meta name="fetch-nonce" content="v2:572a101a-d920-a2fc-1564-ee7abea1ce5a">
+
+    
+  <meta name="current-catalog-service-hash" content="56253a530ab9027b25719525dcbe6007461a3202218f6f5dfce5a601c121cbcb">
+
+
+  <meta name="request-id" content="E012:131147:48D74D:58FD15:6979A888" data-turbo-transient="true"><meta name="html-safe-nonce" content="72bb23382fe12c1ac0f71c81c477a4a9b062a4b854a726a215200ea9683e279c" data-turbo-transient="true"><meta name="visitor-payload" content="eyJyZWZlcnJlciI6Imh0dHBzOi8vZ2lzdC5naXRodWIuY29tL2lzZGF2aWRkb25nLzIzY2MxNDBjMTc4MDgyOGI0NGY3OTM5N2Y3MzdiOTVlIiwicmVxdWVzdF9pZCI6IkUwMTI6MTMxMTQ3OjQ4RDc0RDo1OEZEMTU6Njk3OUE4ODgiLCJ2aXNpdG9yX2lkIjoiNjQxNjA0NTgyNjEzNjE4ODEwMiIsInJlZ2lvbl9lZGdlIjoiY2VudHJhbGluZGlhIiwicmVnaW9uX3JlbmRlciI6ImlhZCJ9" data-turbo-transient="true"><meta name="visitor-hmac" content="86d7ddc16a99ef6b71dbc81ec87777d5b5a44e96e6770444607625288f7d96a3" data-turbo-transient="true">
+
+
+
+
+  <meta name="github-keyboard-shortcuts" content="copilot" data-turbo-transient="true">
+  
+
+  <meta name="selected-link" value="/search" data-turbo-transient="">
+  <link rel="assets" href="https://github.githubassets.com/">
+
+    <meta name="google-site-verification" content="Apib7-x98H0j5cPqHWwSMm6dNU4GmODRoqxLiDzdx9I">
+
+<meta name="octolytics-url" content="https://collector.github.com/github/collect"><meta name="octolytics-actor-id" content="247335722"><meta name="octolytics-actor-login" content="vsd07371-bot"><meta name="octolytics-actor-hash" content="c044ca3343aafcbc75e3cb9ff2e0fd01c6178c2e079027a04320589f899cfb14">
+
+  <meta name="analytics-location" content="/search" data-turbo-transient="true">
+
+  
+
+
+
+
+    <meta name="user-login" content="vsd07371-bot">
+
+  <link rel="sudo-modal" href="https://gist.github.com/sessions/sudo_modal">
+
+    <meta name="viewport" content="width=device-width">
+
+    
+
+      <meta name="description" content="GitHub is where people build software. More than 150 million people use GitHub to discover, fork, and contribute to over 420 million projects.">
+
+      <link rel="search" type="application/opensearchdescription+xml" href="https://gist.github.com/opensearch-gist.xml" title="Gist">
+
+    <link rel="fluid-icon" href="https://gist.github.com/fluidicon.png" title="GitHub">
+    <meta property="fb:app_id" content="1401488693436528">
+    <meta name="apple-itunes-app" content="app-id=1477376905, app-argument=https://gist.github.com/search?q=index.html">
+
+      <meta property="og:url" content="https://gist.github.com">
+  <meta property="og:site_name" content="GitHub">
+  <meta property="og:title" content="Build software better, together">
+  <meta property="og:description" content="GitHub is where people build software. More than 150 million people use GitHub to discover, fork, and contribute to over 420 million projects.">
+  <meta property="og:image" content="https://github.githubassets.com/assets/github-logo-55c5b9a1fe52.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="1200">
+  <meta property="og:image" content="https://github.githubassets.com/assets/github-mark-57519b92ca4e.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="620">
+  <meta property="og:image" content="https://github.githubassets.com/assets/github-octocat-13c86b8b336d.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="620">
+
+  <meta property="twitter:site" content="github">
+  <meta property="twitter:site:id" content="13334762">
+  <meta property="twitter:creator" content="github">
+  <meta property="twitter:creator:id" content="13334762">
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:title" content="GitHub">
+  <meta property="twitter:description" content="GitHub is where people build software. More than 150 million people use GitHub to discover, fork, and contribute to over 420 million projects.">
+  <meta property="twitter:image" content="https://github.githubassets.com/assets/github-logo-55c5b9a1fe52.png">
+  <meta property="twitter:image:width" content="1200">
+  <meta property="twitter:image:height" content="1200">
+
+
+      <link rel="shared-web-socket" href="wss://alive.github.com/_sockets/u/247335722/ws?session=eyJ2IjoiVjMiLCJ1IjoyNDczMzU3MjIsInMiOjE5NDk2NjQ2OTIsImMiOjE0NDY4NTYzMTAsInQiOjE3Njk1ODA2ODF9--82a6b21c57b3a48b8c1664c5af800cd03c1e51b527296d6e4581d0b9acb788a0" data-refresh-url="/_alive" data-session-id="968846522240aea5a4d5108d1c7a6e61ada3f57ab88cf2c7284090aa00d6a363">
+      <link rel="shared-web-socket-src" href="https://gist.github.com/assets-cdn/worker/socket-worker-213b1993fcd8.js">
+
+
+      <meta name="hostname" content="gist.github.com">
+
+
+      <meta name="keyboard-shortcuts-preference" content="all">
+      <meta name="hovercards-preference" content="true">
+      <meta name="announcement-preference-hovercard" content="true">
+
+        <meta name="expected-hostname" content="gist.github.com">
+
+
+  <meta http-equiv="x-pjax-version" content="93d2772481c7b5708f98fce73500f95990d166b1fe119d324a5cb9074d956dd5" data-turbo-track="reload">
+  <meta http-equiv="x-pjax-csp-version" content="21a43568025709b66240454fc92d4f09335a96863f8ab1c46b4a07f6a5b67102" data-turbo-track="reload">
+  <meta http-equiv="x-pjax-css-version" content="3ecb54a6abbd0be974a513390f33039626c8cae39e1d51c18e298ff85311e68d" data-turbo-track="reload">
+  <meta http-equiv="x-pjax-js-version" content="c049b65ec7e54cbf2521f5a560b6527714c612b0bd169188e2ea6e16f83bd5f4" data-turbo-track="reload">
+
+  <meta name="turbo-cache-control" content="no-preview" data-turbo-transient="">
+
+      <link crossorigin="anonymous" media="all" rel="stylesheet" href="./index_files/gist-8058c9745533.css">
+
+
+
+
+    <meta name="turbo-body-classes" content="logged-in env-production page-responsive">
+  <meta name="disable-turbo" content="false">
+
+
+  <meta name="browser-stats-url" content="https://api.github.com/_private/browser/stats">
+
+  <meta name="browser-errors-url" content="https://api.github.com/_private/browser/errors">
+
+  <meta name="release" content="87b137883e35e2766c3d0f6a257c4044f6390b83">
+  <meta name="ui-target" content="full">
+
+  <link rel="mask-icon" href="https://github.githubassets.com/assets/pinned-octocat-093da3e6fa40.svg" color="#000000">
+  <link rel="alternate icon" class="js-site-favicon" type="image/png" href="https://github.githubassets.com/favicons/favicon-dark.png">
+  <link rel="icon" class="js-site-favicon" type="image/svg+xml" href="https://github.githubassets.com/favicons/favicon-dark.svg" data-base-href="https://github.githubassets.com/favicons/favicon">
+
+<meta name="theme-color" content="#1e2327">
+<meta name="color-scheme" content="light dark">
+
+
+
+  <link rel="stylesheet" type="text/css" href="./index_files/14814.29aaeaafa90f007c6f61.module.css" crossorigin="anonymous"><style id="ms-consent-banner-main-styles">.w8hcgFksdo30C8w-bygqu{color:#000}.ydkKdaztSS0AeHWIeIHsQ a{color:#0067B8}.erL690_8JwUW-R4bJRcfl{background-color:#EBEBEB;border:none;color:#000}.erL690_8JwUW-R4bJRcfl:enabled:hover{color:#000;background-color:#DBDBDB;box-shadow:0px 4px 10px rgba(0,0,0,0.25);border:none}.erL690_8JwUW-R4bJRcfl:enabled:focus{background-color:#DBDBDB;box-shadow:0px 4px 10px rgba(0,0,0,0.25);border:2px solid #000}.erL690_8JwUW-R4bJRcfl:disabled{opacity:1;color:rgba(0,0,0,0.2);background-color:rgba(0,0,0,0.2);border:none}._1zNQOqxpBFSokeCLGi_hGr{border:none;background-color:#0067B8;color:#fff}._1zNQOqxpBFSokeCLGi_hGr:enabled:hover{color:#fff;background-color:#0067B8;box-shadow:0px 4px 10px rgba(0,0,0,0.25);border:none}._1zNQOqxpBFSokeCLGi_hGr:enabled:focus{background-color:#0067B8;box-shadow:0px 4px 10px rgba(0,0,0,0.25);border:2px solid #000}._1zNQOqxpBFSokeCLGi_hGr:disabled{opacity:1;color:rgba(0,0,0,0.2);background-color:rgba(0,120,215,0.2);border:none}._23tra1HsiiP6cT-Cka-ycB{position:relative;display:flex;z-index:9999;width:100%;background-color:#F2F2F2;justify-content:space-between;text-align:left}div[dir="rtl"]._23tra1HsiiP6cT-Cka-ycB{text-align:right}._1Upc2NjY8AlDn177YoVj0y{margin:0;padding-left:5%;padding-top:8px;padding-bottom:8px}div[dir="rtl"] ._1Upc2NjY8AlDn177YoVj0y{margin:0;padding:8px 5% 8px 0;float:none}._23tra1HsiiP6cT-Cka-ycB svg{fill:none;max-width:none;max-height:none}._1V_hlU-7jdtPiooHMu89BB{display:table-cell;padding:12px;width:24px;height:24px;font-family:Segoe UI, SegoeUI, Arial, sans-serif;font-style:normal;font-weight:normal;font-size:24px;line-height:0}.f6QKJD7fhSbnJLarTL-W-{display:table-cell;vertical-align:middle;padding:0;font-family:Segoe UI, SegoeUI, Arial, sans-serif;font-style:normal;font-weight:normal;font-size:13px;line-height:16px}.f6QKJD7fhSbnJLarTL-W- a{text-decoration:underline}._2j0fmugLb1FgYz6KPuB91w{display:inline-block;margin-left:5%;margin-right:5%;min-width:40%;min-width:calc((150px + 3 * 4px) * 2 + 150px);min-width:-webkit-fit-content;min-width:-moz-fit-content;min-width:fit-content;align-self:center;position:relative}._1XuCi2WhiqeWRUVp3pnFG3{margin:4px;padding:5px;min-width:150px;min-height:36px;vertical-align:top;cursor:pointer;font-family:Segoe UI, SegoeUI, Arial, sans-serif;font-style:normal;font-weight:normal;font-size:15px;line-height:20px;text-align:center}._1XuCi2WhiqeWRUVp3pnFG3:focus{box-sizing:border-box}._1XuCi2WhiqeWRUVp3pnFG3:disabled{cursor:not-allowed}._2bvsb3ubApyZ0UGoQA9O9T{display:block;position:fixed;z-index:10000;top:0;left:0;width:100%;height:100%;background-color:rgba(255,255,255,0.6);overflow:auto;text-align:left}div[dir="rtl"]._2bvsb3ubApyZ0UGoQA9O9T{text-align:right}div[dir="rtl"] ._2bvsb3ubApyZ0UGoQA9O9T{left:auto;right:0}.AFsJE948muYyzCMktdzuk{position:relative;top:8%;margin-bottom:40px;margin-left:auto;margin-right:auto;box-sizing:border-box;width:640px;background-color:#fff;border:1px solid #0067B8}._3kWyBRbW_dgnMiEyx06Fu4{float:right;z-index:1;margin:2px;padding:12px;border:none;cursor:pointer;font-family:Segoe UI, SegoeUI, Arial, sans-serif;font-style:normal;font-weight:normal;font-size:13px;line-height:13px;display:flex;align-items:center;text-align:center;color:#666;background-color:#fff}div[dir="rtl"] ._3kWyBRbW_dgnMiEyx06Fu4{margin:2px;padding:12px;float:left}.uCYvKvHXrhjNgflv1VqdD{position:static;margin-top:36px;margin-left:36px;margin-right:36px}._17pX1m9O_W--iZbDt3Ta5r{margin-top:0;margin-bottom:12px;font-family:Segoe UI, SegoeUI, Arial, sans-serif;font-style:normal;font-weight:600;font-size:20px;line-height:24px;text-transform:none}._1kBkHQ1V1wu3kl-YcLgUr6{height:446px;overflow:auto}._20_nXDf6uFs9Q6wxRXG-I-{margin-top:0;font-family:Segoe UI, SegoeUI, Arial, sans-serif;font-style:normal;font-weight:normal;font-size:15px;line-height:20px}._20_nXDf6uFs9Q6wxRXG-I- a{text-decoration:underline}dl._2a0NH_GDQEQe5Ynfo7suVH{margin-top:36px;margin-bottom:0;padding:0;list-style:none;text-transform:none}dt._3j_LCPv7fyXv3A8FIXVwZ4{margin-top:20px;float:none;font-family:Segoe UI, SegoeUI, Arial, sans-serif;font-style:normal;font-weight:600;font-size:18px;line-height:24px;list-style:none}.k-vxTGFbdq1aOZB2HHpjh{margin:0;padding:0;border:none}._2Bucyy75c_ogoU1g-liB5R{margin:0;padding:0;border-bottom:none;font-family:Segoe UI, SegoeUI, Arial, sans-serif;font-style:normal;font-weight:600;font-size:18px;line-height:24px;text-transform:none}._63gwfzV8dclrsl2cfd90r{display:inline-block;margin-top:0;margin-bottom:13px;font-family:Segoe UI, SegoeUI, Arial, sans-serif;font-style:normal;font-weight:normal;font-size:15px;line-height:20px}._1l8wM_4mRYGz3Iu7l3BZR7{display:block}._2UE03QS02aZGkslegN_F-i{display:inline-block;position:relative;left:5px;margin-bottom:13px;margin-right:34px;padding:3px}div[dir="rtl"] ._2UE03QS02aZGkslegN_F-i{margin:0 0 13px 34px;padding:3px;float:none}div[dir="rtl"] ._2UE03QS02aZGkslegN_F-i{left:auto;right:5px}._23tra1HsiiP6cT-Cka-ycB *::before,._2bvsb3ubApyZ0UGoQA9O9T *::before,._23tra1HsiiP6cT-Cka-ycB *::after,._2bvsb3ubApyZ0UGoQA9O9T *::after{box-sizing:inherit}._1HSFn0HzGo6w4ADApV8-c4{outline:2px solid rgba(0,0,0,0.8)}input[type="radio"]._1dp8Vp5m3HwAqGx8qBmFV2{display:inline-block;position:relative;margin-top:0;margin-left:0;margin-right:0;height:0;width:0;border-radius:0;cursor:pointer;outline:none;box-sizing:border-box;-webkit-appearance:none;-moz-appearance:none;appearance:none}input[type="radio"]._1dp8Vp5m3HwAqGx8qBmFV2+label::before{display:block;position:absolute;top:5px;left:3px;height:19px;width:19px;content:"";border-radius:50%;border:1px solid #000;background-color:#fff}div[dir="rtl"] input[type="radio"]._1dp8Vp5m3HwAqGx8qBmFV2+label::before{left:auto;right:3px}input[type="radio"]._1dp8Vp5m3HwAqGx8qBmFV2:not(:disabled)+label:hover::before{border:1px solid #0067B8}input[type="radio"]._1dp8Vp5m3HwAqGx8qBmFV2:not(:disabled)+label:hover::after{display:block;position:absolute;top:10px;left:8px;height:9px;width:9px;content:"";border-radius:50%;background-color:rgba(0,0,0,0.8)}div[dir="rtl"] input[type="radio"]._1dp8Vp5m3HwAqGx8qBmFV2:not(:disabled)+label:hover::after{left:auto;right:8px}input[type="radio"]._1dp8Vp5m3HwAqGx8qBmFV2:not(:disabled)+label:focus::before{border:1px solid #0067B8}input[type="radio"]._1dp8Vp5m3HwAqGx8qBmFV2:not(:disabled)+label:focus::after{display:block;position:absolute;top:10px;left:8px;height:9px;width:9px;content:"";border-radius:50%;background-color:#000}div[dir="rtl"] input[type="radio"]._1dp8Vp5m3HwAqGx8qBmFV2:not(:disabled)+label:focus::after{left:auto;right:8px}input[type="radio"]._1dp8Vp5m3HwAqGx8qBmFV2:checked+label::after{display:block;position:absolute;top:10px;left:8px;height:9px;width:9px;content:"";border-radius:50%;background-color:#000}div[dir="rtl"] input[type="radio"]._1dp8Vp5m3HwAqGx8qBmFV2:checked+label::after{left:auto;right:8px}input[type="radio"]._1dp8Vp5m3HwAqGx8qBmFV2:disabled+label{cursor:not-allowed}input[type="radio"]._1dp8Vp5m3HwAqGx8qBmFV2:disabled+label::before{border:1px solid rgba(0,0,0,0.2);background-color:rgba(0,0,0,0.2)}._3RJzeL3l9Rl_lAQEm6VwdX{display:block;position:static;float:right;margin-top:0;margin-bottom:0;margin-left:19px;margin-right:0;padding-top:0;padding-bottom:0;padding-left:8px;padding-right:0;width:80%;width:calc(100% - 19px);font-family:Segoe UI, SegoeUI, Arial, sans-serif;font-style:normal;font-weight:normal;font-size:15px;line-height:20px;text-transform:none;cursor:pointer;box-sizing:border-box}div[dir="rtl"] ._3RJzeL3l9Rl_lAQEm6VwdX{margin:0 19px 0 0;padding:0 8px 0 0;float:left}.nohp3sIG12ZBhzcMnPala{margin-top:20px;margin-bottom:48px}._2uhaEsmeotZ3P-M0AXo2kF{padding:0;width:278px;height:36px;cursor:pointer;font-family:Segoe UI, SegoeUI, Arial, sans-serif;font-style:normal;font-weight:normal;font-size:15px;line-height:20px;text-align:center}._2uhaEsmeotZ3P-M0AXo2kF:focus{box-sizing:border-box}._2uhaEsmeotZ3P-M0AXo2kF:disabled{cursor:not-allowed}._3tOu1FJ59c_xz_PmI1lKV5{float:right;padding:0;width:278px;height:36px;cursor:pointer;font-family:Segoe UI, SegoeUI, Arial, sans-serif;font-style:normal;font-weight:normal;font-size:15px;line-height:20px;text-align:center}._3tOu1FJ59c_xz_PmI1lKV5:focus{box-sizing:border-box}._3tOu1FJ59c_xz_PmI1lKV5:disabled{cursor:not-allowed}div[dir="rtl"] ._3tOu1FJ59c_xz_PmI1lKV5{margin:0;padding:0;float:left}@media only screen and (max-width: 768px){._2j0fmugLb1FgYz6KPuB91w,._1Upc2NjY8AlDn177YoVj0y{padding-top:8px;padding-bottom:12px;padding-left:3.75%;padding-right:3.75%;margin:0;width:92.5%}._23tra1HsiiP6cT-Cka-ycB{display:block}._1XuCi2WhiqeWRUVp3pnFG3{margin-bottom:8px;margin-left:0;margin-right:0;width:100%}._2bvsb3ubApyZ0UGoQA9O9T{overflow:hidden}.AFsJE948muYyzCMktdzuk{top:1.8%;width:93.33%;height:96.4%;overflow:hidden}.uCYvKvHXrhjNgflv1VqdD{margin-top:24px;margin-left:24px;margin-right:24px;height:100%}._1kBkHQ1V1wu3kl-YcLgUr6{height:62%;height:calc(100% - 188px);min-height:50%}._2uhaEsmeotZ3P-M0AXo2kF{width:100%}._3tOu1FJ59c_xz_PmI1lKV5{margin-bottom:12px;margin-left:0;width:100%}div[dir="rtl"] ._3tOu1FJ59c_xz_PmI1lKV5{margin:0 0 12px 0;padding:0;float:none}}@media only screen and (max-width: 768px) and (orientation: landscape), only screen and (max-height: 260px), only screen and (max-width: 340px){.AFsJE948muYyzCMktdzuk{overflow:auto}}@media only screen and (max-height: 260px), only screen and (max-width: 340px){._1XuCi2WhiqeWRUVp3pnFG3{min-width:0}._3kWyBRbW_dgnMiEyx06Fu4{padding:3%}.uCYvKvHXrhjNgflv1VqdD{margin-top:3%;margin-left:3%;margin-right:3%}._17pX1m9O_W--iZbDt3Ta5r{margin-bottom:3%}._1kBkHQ1V1wu3kl-YcLgUr6{height:calc(79% - 64px)}.nohp3sIG12ZBhzcMnPala{margin-top:5%;margin-bottom:10%}._3tOu1FJ59c_xz_PmI1lKV5{margin-bottom:3%}div[dir="rtl"] ._3tOu1FJ59c_xz_PmI1lKV5{margin:0 0 3% 0;padding:0;float:none}}
+</style><style type="text/css" id="ms-consent-banner-theme-styles">._23tra1HsiiP6cT-Cka-ycB {
+            background-color: #24292f !important;
+        }.w8hcgFksdo30C8w-bygqu {
+            color: #ffffff !important;
+        }.ydkKdaztSS0AeHWIeIHsQ a {
+            color: #d8b9ff !important;
+        }._2bvsb3ubApyZ0UGoQA9O9T {
+            background-color: rgba(23, 23, 23, 0.8) !important;
+        }.AFsJE948muYyzCMktdzuk {
+            background-color: #24292f !important;
+            border: 1px solid #d8b9ff !important;
+        }._3kWyBRbW_dgnMiEyx06Fu4 {
+            color: #d8b9ff !important;
+            background-color: #24292f !important;
+        }._1zNQOqxpBFSokeCLGi_hGr {
+            border: 1px solid #ffffff !important;
+            background-color: #ffffff !important;
+            color: #1f2328 !important;
+        }._1zNQOqxpBFSokeCLGi_hGr:enabled:hover {
+            color: #1f2328 !important;
+            background-color: #d8b9ff !important;
+            box-shadow: none !important;
+            border: 1px solid transparent !important;
+        }._1zNQOqxpBFSokeCLGi_hGr:enabled:focus {
+            background-color: #d8b9ff !important;
+            box-shadow: none !important;
+            border: 2px solid #ffffff !important;
+        }._1zNQOqxpBFSokeCLGi_hGr:disabled {
+            opacity: 0.5 !important;
+            color: #1f2328 !important;
+            background-color: #ffffff !important;
+            border: 1px solid transparent !important;
+        }.erL690_8JwUW-R4bJRcfl {
+            border: 1px solid #eaeef2 !important;
+            background-color: #32383f !important;
+            color: #ffffff !important;
+        }.erL690_8JwUW-R4bJRcfl:enabled:hover {
+            color: #ffffff !important;
+            background-color: #24292f !important;
+            box-shadow: none !important;
+            border: 1px solid #ffffff !important;
+        }.erL690_8JwUW-R4bJRcfl:enabled:focus {
+            background-color: #24292f !important;
+            box-shadow: none !important;
+            border: 2px solid #6e7781 !important;
+        }.erL690_8JwUW-R4bJRcfl:disabled {
+            opacity: 0.5 !important;
+            color: #ffffff !important;
+            background-color: #424a53 !important;
+            border: 1px solid #6e7781 !important;
+        }input[type="radio"]._1dp8Vp5m3HwAqGx8qBmFV2 + label::before {
+            border: 1px solid #d8b9ff !important;
+            background-color: #24292f !important;
+        }._1HSFn0HzGo6w4ADApV8-c4 {
+            outline: 2px solid #ffffff !important;
+        }input[type="radio"]._1dp8Vp5m3HwAqGx8qBmFV2:checked + label::after {
+            background-color: #d8b9ff !important;
+        }input[type="radio"]._1dp8Vp5m3HwAqGx8qBmFV2 + label:hover::before {
+            border: 1px solid #ffffff !important;
+        }input[type="radio"]._1dp8Vp5m3HwAqGx8qBmFV2 + label:hover::after {
+            background-color: #ffffff !important;
+        }input[type="radio"]._1dp8Vp5m3HwAqGx8qBmFV2 + label:focus::before {
+            border: 1px solid #ffffff !important;
+        }input[type="radio"]._1dp8Vp5m3HwAqGx8qBmFV2 + label:focus::after {
+            background-color: #d8b9ff !important;
+        }input[type="radio"]._1dp8Vp5m3HwAqGx8qBmFV2:disabled + label::before {
+            border: 1px solid rgba(227, 227, 227, 0.2) !important;
+            background-color: rgba(227, 227, 227, 0.2) !important;
+        }</style></head>
+
+  <body class="logged-in env-production page-responsive" style="word-wrap: break-word;" data-dialog-scroll-optimized="">
+    <div data-turbo-body="" class="logged-in env-production page-responsive" style="word-wrap: break-word;">
+      <div id="__primerPortalRoot__" role="region" style="z-index: 1000; position: absolute; width: 100%;" data-turbo-permanent=""></div>
+      
+
+
+
+    <div class="position-relative header-wrapper js-header-wrapper ">
+      <a href="https://gist.github.com/search?q=index.html#start-of-content" data-skip-target-assigned="false" class="p-3 color-bg-accent-emphasis color-fg-on-emphasis show-on-focus js-skip-to-content">Skip to content</a>
+
+      <span data-view-component="true" class="progress-pjax-loader Progress position-fixed width-full">
+    <span style="width: 0%;" data-view-component="true" class="Progress-item progress-pjax-loader-bar left-0 top-0 color-bg-accent-emphasis"></span>
+</span>      
+      
+      <link crossorigin="anonymous" media="all" rel="stylesheet" href="./index_files/primer-react.7930ef41a571f44fa0c8.module.css">
+<link crossorigin="anonymous" media="all" rel="stylesheet" href="./index_files/keyboard-shortcuts-dialog.29aaeaafa90f007c6f61.module.css">
+
+<react-partial partial-name="keyboard-shortcuts-dialog" data-ssr="false" data-attempted-ssr="false" data-react-profiling="true" data-catalyst="" class="loaded">
+  
+  <script type="application/json" data-target="react-partial.embeddedData">{"props":{"docsUrl":"https://docs.github.com/get-started/accessibility/keyboard-shortcuts"}}</script>
+  <div data-target="react-partial.reactRoot"><div class="d-none"></div><script type="application/json" id="__PRIMER_DATA__r_0___">{"resolvedServerColorMode":"night"}</script></div>
+</react-partial>
+
+
+
+
+
+      
+
+            <div class="Header js-details-container Details flex-wrap flex-md-nowrap p-responsive" role="banner">
+  <div class="Header-item d-none d-md-flex">
+    <a class="Header-link" data-hotkey="g d" aria-label="Gist Homepage " style="--focus-outlineColor: #fff;" href="https://gist.github.com/">
+  <svg aria-hidden="true" height="24" viewBox="0 0 24 24" version="1.1" width="24" data-view-component="true" class="octicon octicon-mark-github v-align-middle d-inline-block d-md-none">
+    <path d="M12 1C5.923 1 1 5.923 1 12c0 4.867 3.149 8.979 7.521 10.436.55.096.756-.233.756-.522 0-.262-.013-1.128-.013-2.049-2.764.509-3.479-.674-3.699-1.292-.124-.317-.66-1.293-1.127-1.554-.385-.207-.936-.715-.014-.729.866-.014 1.485.797 1.691 1.128.99 1.663 2.571 1.196 3.204.907.096-.715.385-1.196.701-1.471-2.448-.275-5.005-1.224-5.005-5.432 0-1.196.426-2.186 1.128-2.956-.111-.275-.496-1.402.11-2.915 0 0 .921-.288 3.024 1.128a10.193 10.193 0 0 1 2.75-.371c.936 0 1.871.123 2.75.371 2.104-1.43 3.025-1.128 3.025-1.128.605 1.513.221 2.64.111 2.915.701.77 1.127 1.747 1.127 2.956 0 4.222-2.571 5.157-5.019 5.432.399.344.743 1.004.743 2.035 0 1.471-.014 2.654-.014 3.025 0 .289.206.632.756.522C19.851 20.979 23 16.854 23 12c0-6.077-4.922-11-11-11Z"></path>
+</svg>
+  <svg aria-hidden="true" height="24" viewBox="0 0 68 24" version="1.1" width="68" data-view-component="true" class="octicon octicon-logo-github v-align-middle d-none d-md-inline-block">
+    <path d="M27.8 17.908h-.03c.013 0 .022.014.035.017l.01-.002-.016-.015Zm.005.017c-.14.001-.49.073-.861.073-1.17 0-1.575-.536-1.575-1.234v-4.652h2.385c.135 0 .24-.12.24-.283V9.302c0-.133-.12-.252-.24-.252H25.37V5.913c0-.119-.075-.193-.21-.193h-3.24c-.136 0-.21.074-.21.193V9.14s-1.636.401-1.741.416a.255.255 0 0 0-.195.253v2.021c0 .164.12.282.255.282h1.665v4.876c0 3.627 2.55 3.998 4.29 3.998.796 0 1.756-.252 1.906-.327.09-.03.135-.134.135-.238v-2.23a.264.264 0 0 0-.219-.265Zm35.549-3.272c0-2.69-1.095-3.047-2.25-2.928-.9.06-1.62.505-1.62.505v5.232s.735.506 1.83.536c1.545.044 2.04-.506 2.04-3.345ZM67 14.415c0 5.099-1.665 6.555-4.576 6.555-2.46 0-3.78-1.233-3.78-1.233s-.06.683-.135.773c-.045.089-.12.118-.21.118h-2.22c-.15 0-.286-.119-.286-.252l.03-16.514a.26.26 0 0 1 .255-.252h3.196a.26.26 0 0 1 .255.252v5.604s1.23-.788 3.03-.788l-.015-.03c1.8 0 4.456.67 4.456 5.767ZM53.918 9.05h-3.15c-.165 0-.255.119-.255.282v8.086s-.826.58-1.95.58c-1.126 0-1.456-.506-1.456-1.62v-7.06a.262.262 0 0 0-.255-.254h-3.21a.262.262 0 0 0-.256.253v7.596c0 3.27 1.846 4.087 4.381 4.087 2.085 0 3.78-1.145 3.78-1.145s.076.58.12.67c.03.074.136.133.24.133h2.011a.243.243 0 0 0 .255-.253l.03-11.103c0-.133-.12-.252-.285-.252Zm-35.556-.015h-3.195c-.135 0-.255.134-.255.297v10.91c0 .297.195.401.45.401h2.88c.3 0 .375-.134.375-.401V9.287a.262.262 0 0 0-.255-.252ZM16.787 4.01c-1.155 0-2.07.907-2.07 2.051 0 1.145.915 2.051 2.07 2.051a2.04 2.04 0 0 0 2.04-2.05 2.04 2.04 0 0 0-2.04-2.052Zm24.74-.372H38.36a.262.262 0 0 0-.255.253v6.08H33.14v-6.08a.262.262 0 0 0-.255-.253h-3.196a.262.262 0 0 0-.255.253v16.514c0 .133.135.252.255.252h3.196a.262.262 0 0 0 .255-.253v-7.06h4.966l-.03 7.06c0 .134.12.253.255.253h3.195a.262.262 0 0 0 .255-.253V3.892a.262.262 0 0 0-.255-.253Zm-28.31 7.313v8.532c0 .06-.015.163-.09.193 0 0-1.875 1.323-4.966 1.323C4.426 21 0 19.84 0 12.2S3.87 2.986 7.651 3c3.27 0 4.59.728 4.8.862.06.075.09.134.09.208l-.63 2.646c0 .134-.134.297-.3.253-.54-.164-1.35-.49-3.255-.49-2.205 0-4.575.623-4.575 5.543s2.25 5.5 3.87 5.5c1.38 0 1.875-.164 1.875-.164V13.94H7.321c-.165 0-.285-.12-.285-.253v-2.735c0-.134.12-.252.285-.252h5.61c.166 0 .286.118.286.252Z"></path>
+</svg>
+  <svg aria-hidden="true" height="24" viewBox="0 0 38 24" version="1.1" width="38" data-view-component="true" class="octicon octicon-logo-gist v-align-middle d-none d-md-inline-block">
+    <path d="M7.05 13.095v-1.5h5.28v8.535c-1.17.555-2.925.96-5.385.96C1.665 21.09 0 17.055 0 12.045S1.695 3 6.945 3c2.43 0 3.96.495 4.92.99v1.575c-1.83-.75-3-1.095-4.92-1.095-3.855 0-5.22 3.315-5.22 7.59s1.365 7.575 5.205 7.575c1.335 0 2.97-.105 3.795-.51v-6.03H7.05Zm16.47 1.035h.045c3.33.3 4.125 1.425 4.125 3.345 0 1.815-1.14 3.615-4.71 3.615-1.125 0-2.745-.285-3.495-.585v-1.41c.705.255 1.83.54 3.495.54 2.43 0 3.09-1.035 3.09-2.13 0-1.065-.33-1.815-2.655-2.01-3.39-.3-4.095-1.5-4.095-3.12 0-1.665 1.08-3.465 4.38-3.465 1.095 0 2.34.135 3.375.585v1.41c-.915-.3-1.83-.54-3.405-.54-2.325 0-2.82.855-2.82 2.01 0 1.035.42 1.56 2.67 1.755Zm12.87-4.995v1.275h-3.63v7.305c0 1.425.795 2.01 2.25 2.01.3 0 .63 0 .915-.045v1.335c-.255.045-.75.075-1.035.075-1.965 0-3.75-.9-3.75-3.195v-7.5H28.8v-.72l2.34-.66V5.85l1.62-.465v3.75h3.63ZM16.635 9.09v9.615c0 .81.285 1.05 1.005 1.05v1.335c-1.71 0-2.58-.705-2.58-2.58V9.09h1.575Zm.375-3.495c0 .66-.51 1.17-1.17 1.17a1.14 1.14 0 0 1-1.155-1.17c0-.66.48-1.17 1.155-1.17s1.17.51 1.17 1.17Z"></path>
+</svg>
+</a>
+
+
+  </div>
+
+  <div class="Header-item d-md-none">
+      <button aria-label="Toggle navigation" aria-expanded="false" type="button" data-view-component="true" class="Header-link js-details-target btn-link">    <svg aria-hidden="true" height="24" viewBox="0 0 24 24" version="1.1" width="24" data-view-component="true" class="octicon octicon-three-bars">
+    <path d="M3.75 5.25a.75.75 0 0 0 0 1.5h16.5a.75.75 0 0 0 0-1.5H3.75Zm0 6a.75.75 0 0 0 0 1.5h16.5a.75.75 0 0 0 0-1.5H3.75Zm0 6a.75.75 0 0 0 0 1.5h16.5a.75.75 0 0 0 0-1.5H3.75Z"></path>
+</svg>
+</button>  </div>
+
+  <div class="Header-item Header-item--full js-site-search flex-column flex-md-row width-full flex-order-2 flex-md-order-none mr-0 mr-md-3 mt-3 mt-md-0 Details-content--hidden-not-important d-md-flex">
+
+    <nav aria-label="Global" class="d-flex flex-column flex-md-row flex-self-stretch flex-md-self-auto">
+  <a class="Header-link mr-0 mr-md-3 py-2 py-md-0 border-top border-md-top-0 border-white-fade" data-ga-click="Header, go to all gists, text:all gists" href="https://gist.github.com/discover">All gists</a>
+
+  <a class="Header-link mr-0 mr-md-3 py-2 py-md-0 border-top border-md-top-0 border-white-fade" data-ga-click="Header, go to GitHub, text:Back to GitHub" href="https://github.com/">Back to GitHub</a>
+
+    <a class="Header-link d-block d-md-none mr-0 mr-md-3 py-2 py-md-0 border-top border-md-top-0 border-white-fade" aria-label="View profile and more" aria-expanded="false" aria-haspopup="false" href="https://gist.github.com/vsd07371-bot">
+      <img class="avatar avatar-user" src="./index_files/247335722" width="20" height="20" alt="@vsd07371-bot">
+      vsd07371-bot
+</a>
+    <!-- '"` --><!-- </textarea></xmp> --><form data-turbo="false" action="https://gist.github.com/auth/github/logout" accept-charset="UTF-8" method="post"><input type="hidden" name="authenticity_token" value="wIb4jMVwpzyTgmWw8FOmpDkVmlVj6FTQHqg640fiQPz8zXhFRgd7GDMo5GPRK4pqnRVhlpEJZene32IkwfUuHA">
+      <button type="submit" class="Header-link mr-0 mr-md-3 py-2 py-md-0 border-top border-md-top-0 border-white-fade d-md-none btn-link d-block width-full text-left" style="padding-left: 2px;" data-analytics-event="{&quot;category&quot;:&quot;Header&quot;,&quot;action&quot;:&quot;sign out&quot;,&quot;label&quot;:&quot;icon:logout&quot;}">
+        <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-sign-out v-align-middle">
+    <path d="M2 2.75C2 1.784 2.784 1 3.75 1h2.5a.75.75 0 0 1 0 1.5h-2.5a.25.25 0 0 0-.25.25v10.5c0 .138.112.25.25.25h2.5a.75.75 0 0 1 0 1.5h-2.5A1.75 1.75 0 0 1 2 13.25Zm10.44 4.5-1.97-1.97a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215l3.25 3.25a.75.75 0 0 1 0 1.06l-3.25 3.25a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734l1.97-1.97H6.75a.75.75 0 0 1 0-1.5Z"></path>
+</svg>
+        Sign out
+      </button>
+</form></nav>
+
+  </div>
+
+  <div class="Header-item Header-item--full flex-justify-center d-md-none position-relative">
+    <a class="Header-link" data-hotkey="g d" aria-label="Gist Homepage " style="--focus-outlineColor: #fff;" href="https://gist.github.com/">
+  <svg aria-hidden="true" height="24" viewBox="0 0 24 24" version="1.1" width="24" data-view-component="true" class="octicon octicon-mark-github v-align-middle d-inline-block d-md-none">
+    <path d="M12 1C5.923 1 1 5.923 1 12c0 4.867 3.149 8.979 7.521 10.436.55.096.756-.233.756-.522 0-.262-.013-1.128-.013-2.049-2.764.509-3.479-.674-3.699-1.292-.124-.317-.66-1.293-1.127-1.554-.385-.207-.936-.715-.014-.729.866-.014 1.485.797 1.691 1.128.99 1.663 2.571 1.196 3.204.907.096-.715.385-1.196.701-1.471-2.448-.275-5.005-1.224-5.005-5.432 0-1.196.426-2.186 1.128-2.956-.111-.275-.496-1.402.11-2.915 0 0 .921-.288 3.024 1.128a10.193 10.193 0 0 1 2.75-.371c.936 0 1.871.123 2.75.371 2.104-1.43 3.025-1.128 3.025-1.128.605 1.513.221 2.64.111 2.915.701.77 1.127 1.747 1.127 2.956 0 4.222-2.571 5.157-5.019 5.432.399.344.743 1.004.743 2.035 0 1.471-.014 2.654-.014 3.025 0 .289.206.632.756.522C19.851 20.979 23 16.854 23 12c0-6.077-4.922-11-11-11Z"></path>
+</svg>
+  <svg aria-hidden="true" height="24" viewBox="0 0 68 24" version="1.1" width="68" data-view-component="true" class="octicon octicon-logo-github v-align-middle d-none d-md-inline-block">
+    <path d="M27.8 17.908h-.03c.013 0 .022.014.035.017l.01-.002-.016-.015Zm.005.017c-.14.001-.49.073-.861.073-1.17 0-1.575-.536-1.575-1.234v-4.652h2.385c.135 0 .24-.12.24-.283V9.302c0-.133-.12-.252-.24-.252H25.37V5.913c0-.119-.075-.193-.21-.193h-3.24c-.136 0-.21.074-.21.193V9.14s-1.636.401-1.741.416a.255.255 0 0 0-.195.253v2.021c0 .164.12.282.255.282h1.665v4.876c0 3.627 2.55 3.998 4.29 3.998.796 0 1.756-.252 1.906-.327.09-.03.135-.134.135-.238v-2.23a.264.264 0 0 0-.219-.265Zm35.549-3.272c0-2.69-1.095-3.047-2.25-2.928-.9.06-1.62.505-1.62.505v5.232s.735.506 1.83.536c1.545.044 2.04-.506 2.04-3.345ZM67 14.415c0 5.099-1.665 6.555-4.576 6.555-2.46 0-3.78-1.233-3.78-1.233s-.06.683-.135.773c-.045.089-.12.118-.21.118h-2.22c-.15 0-.286-.119-.286-.252l.03-16.514a.26.26 0 0 1 .255-.252h3.196a.26.26 0 0 1 .255.252v5.604s1.23-.788 3.03-.788l-.015-.03c1.8 0 4.456.67 4.456 5.767ZM53.918 9.05h-3.15c-.165 0-.255.119-.255.282v8.086s-.826.58-1.95.58c-1.126 0-1.456-.506-1.456-1.62v-7.06a.262.262 0 0 0-.255-.254h-3.21a.262.262 0 0 0-.256.253v7.596c0 3.27 1.846 4.087 4.381 4.087 2.085 0 3.78-1.145 3.78-1.145s.076.58.12.67c.03.074.136.133.24.133h2.011a.243.243 0 0 0 .255-.253l.03-11.103c0-.133-.12-.252-.285-.252Zm-35.556-.015h-3.195c-.135 0-.255.134-.255.297v10.91c0 .297.195.401.45.401h2.88c.3 0 .375-.134.375-.401V9.287a.262.262 0 0 0-.255-.252ZM16.787 4.01c-1.155 0-2.07.907-2.07 2.051 0 1.145.915 2.051 2.07 2.051a2.04 2.04 0 0 0 2.04-2.05 2.04 2.04 0 0 0-2.04-2.052Zm24.74-.372H38.36a.262.262 0 0 0-.255.253v6.08H33.14v-6.08a.262.262 0 0 0-.255-.253h-3.196a.262.262 0 0 0-.255.253v16.514c0 .133.135.252.255.252h3.196a.262.262 0 0 0 .255-.253v-7.06h4.966l-.03 7.06c0 .134.12.253.255.253h3.195a.262.262 0 0 0 .255-.253V3.892a.262.262 0 0 0-.255-.253Zm-28.31 7.313v8.532c0 .06-.015.163-.09.193 0 0-1.875 1.323-4.966 1.323C4.426 21 0 19.84 0 12.2S3.87 2.986 7.651 3c3.27 0 4.59.728 4.8.862.06.075.09.134.09.208l-.63 2.646c0 .134-.134.297-.3.253-.54-.164-1.35-.49-3.255-.49-2.205 0-4.575.623-4.575 5.543s2.25 5.5 3.87 5.5c1.38 0 1.875-.164 1.875-.164V13.94H7.321c-.165 0-.285-.12-.285-.253v-2.735c0-.134.12-.252.285-.252h5.61c.166 0 .286.118.286.252Z"></path>
+</svg>
+  <svg aria-hidden="true" height="24" viewBox="0 0 38 24" version="1.1" width="38" data-view-component="true" class="octicon octicon-logo-gist v-align-middle d-none d-md-inline-block">
+    <path d="M7.05 13.095v-1.5h5.28v8.535c-1.17.555-2.925.96-5.385.96C1.665 21.09 0 17.055 0 12.045S1.695 3 6.945 3c2.43 0 3.96.495 4.92.99v1.575c-1.83-.75-3-1.095-4.92-1.095-3.855 0-5.22 3.315-5.22 7.59s1.365 7.575 5.205 7.575c1.335 0 2.97-.105 3.795-.51v-6.03H7.05Zm16.47 1.035h.045c3.33.3 4.125 1.425 4.125 3.345 0 1.815-1.14 3.615-4.71 3.615-1.125 0-2.745-.285-3.495-.585v-1.41c.705.255 1.83.54 3.495.54 2.43 0 3.09-1.035 3.09-2.13 0-1.065-.33-1.815-2.655-2.01-3.39-.3-4.095-1.5-4.095-3.12 0-1.665 1.08-3.465 4.38-3.465 1.095 0 2.34.135 3.375.585v1.41c-.915-.3-1.83-.54-3.405-.54-2.325 0-2.82.855-2.82 2.01 0 1.035.42 1.56 2.67 1.755Zm12.87-4.995v1.275h-3.63v7.305c0 1.425.795 2.01 2.25 2.01.3 0 .63 0 .915-.045v1.335c-.255.045-.75.075-1.035.075-1.965 0-3.75-.9-3.75-3.195v-7.5H28.8v-.72l2.34-.66V5.85l1.62-.465v3.75h3.63ZM16.635 9.09v9.615c0 .81.285 1.05 1.005 1.05v1.335c-1.71 0-2.58-.705-2.58-2.58V9.09h1.575Zm.375-3.495c0 .66-.51 1.17-1.17 1.17a1.14 1.14 0 0 1-1.155-1.17c0-.66.48-1.17 1.155-1.17s1.17.51 1.17 1.17Z"></path>
+</svg>
+</a>
+
+
+  </div>
+
+    <div class="Header-item">
+      <notification-indicator data-channel="eyJjIjoibm90aWZpY2F0aW9uLWNoYW5nZWQ6MjQ3MzM1NzIyIiwidCI6MTc2OTU4MDY4MX0=--aeb1a889431dca1e61188839bf1741f9ff63d2ffa51ade10b57d9e0d9be4cffd" data-indicator-mode="none" data-tooltip-global="You have unread notifications" data-tooltip-unavailable="Notifications are unavailable at the moment." data-tooltip-none="You have no unread notifications" data-fetch-indicator-src="/notifications/indicator" data-fetch-indicator-enabled="true" data-view-component="true" class="js-socket-channel" data-fetch-retry-delay-time="500" data-catalyst="">
+    <a id="AppHeader-notifications-button" href="https://gist.github.com/notifications" class="Header-link notification-indicator position-relative" data-hotkey="g n" data-target="notification-indicator.link" aria-labelledby="notification-indicator-tooltip" data-analytics-event="{&quot;category&quot;:&quot;Header&quot;,&quot;action&quot;:&quot;go to notifications&quot;,&quot;label&quot;:&quot;icon:read&quot;}">
+      <span data-target="notification-indicator.badge" class="mail-status unread" "hidden"="" hidden="">
+      </span>
+
+      <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-bell">
+    <path d="M8 16a2 2 0 0 0 1.985-1.75c.017-.137-.097-.25-.235-.25h-3.5c-.138 0-.252.113-.235.25A2 2 0 0 0 8 16ZM3 5a5 5 0 0 1 10 0v2.947c0 .05.015.098.042.139l1.703 2.555A1.519 1.519 0 0 1 13.482 13H2.518a1.516 1.516 0 0 1-1.263-2.36l1.703-2.554A.255.255 0 0 0 3 7.947Zm5-3.5A3.5 3.5 0 0 0 4.5 5v2.947c0 .346-.102.683-.294.97l-1.703 2.556a.017.017 0 0 0-.003.01l.001.006c0 .002.002.004.004.006l.006.004.007.001h10.964l.007-.001.006-.004.004-.006.001-.007a.017.017 0 0 0-.003-.01l-1.703-2.554a1.745 1.745 0 0 1-.294-.97V5A3.5 3.5 0 0 0 8 1.5Z"></path>
+</svg>
+    </a>
+    <tool-tip id="notification-indicator-tooltip" data-target="notification-indicator.tooltip" for="AppHeader-notifications-button" popover="manual" data-direction="sw" data-type="label" data-view-component="true" class="sr-only position-absolute" aria-hidden="true" role="tooltip"><template shadowrootmode="open"><style>
+      :host {
+        --tooltip-top: var(--tool-tip-position-top, 0);
+        --tooltip-left: var(--tool-tip-position-left, 0);
+        padding: var(--overlay-paddingBlock-condensed) var(--overlay-padding-condensed) !important;
+        font: var(--text-body-shorthand-small);
+        color: var(--tooltip-fgColor, var(--fgColor-onEmphasis)) !important;
+        text-align: center;
+        text-decoration: none;
+        text-shadow: none;
+        text-transform: none;
+        letter-spacing: normal;
+        word-wrap: break-word;
+        white-space: pre;
+        background: var(--tooltip-bgColor, var(--bgColor-emphasis)) !important;
+        border-radius: var(--borderRadius-medium);
+        border: 0 !important;
+        opacity: 0;
+        max-width: var(--overlay-width-small);
+        word-wrap: break-word;
+        white-space: normal;
+        width: max-content !important;
+        inset: var(--tooltip-top) auto auto var(--tooltip-left) !important;
+        overflow: visible !important;
+        text-wrap: balance;
+      }
+
+      :host(:is(.tooltip-n, .tooltip-nw, .tooltip-ne)) {
+        --tooltip-top: calc(var(--tool-tip-position-top, 0) - var(--overlay-offset, 0.25rem));
+        --tooltip-left: var(--tool-tip-position-left);
+      }
+
+      :host(:is(.tooltip-s, .tooltip-sw, .tooltip-se)) {
+        --tooltip-top: calc(var(--tool-tip-position-top, 0) + var(--overlay-offset, 0.25rem));
+        --tooltip-left: var(--tool-tip-position-left);
+      }
+
+      :host(.tooltip-w) {
+        --tooltip-top: var(--tool-tip-position-top);
+        --tooltip-left: calc(var(--tool-tip-position-left, 0) - var(--overlay-offset, 0.25rem));
+      }
+
+      :host(.tooltip-e) {
+        --tooltip-top: var(--tool-tip-position-top);
+        --tooltip-left: calc(var(--tool-tip-position-left, 0) + var(--overlay-offset, 0.25rem));
+      }
+
+      :host:after{
+        position: absolute;
+        display: block;
+        right: 0;
+        left: 0;
+        height: var(--overlay-offset, 0.25rem);
+        content: "";
+      }
+
+      :host(.tooltip-s):after,
+      :host(.tooltip-se):after,
+      :host(.tooltip-sw):after {
+        bottom: 100%
+      }
+
+      :host(.tooltip-n):after,
+      :host(.tooltip-ne):after,
+      :host(.tooltip-nw):after {
+        top: 100%;
+      }
+
+      @keyframes tooltip-appear {
+        from {
+          opacity: 0;
+        }
+        to {
+          opacity: 1;
+        }
+      }
+
+      :host(:popover-open),
+      :host(:popover-open):before {
+        animation-name: tooltip-appear;
+        animation-duration: .1s;
+        animation-fill-mode: forwards;
+        animation-timing-function: ease-in;
+      }
+
+      :host(.\:popover-open) {
+        animation-name: tooltip-appear;
+        animation-duration: .1s;
+        animation-fill-mode: forwards;
+        animation-timing-function: ease-in;
+      }
+
+      @media (forced-colors: active) {
+        :host {
+          outline: solid 1px transparent;
+        }
+
+        :host:before {
+          display: none;
+        }
+      }
+    </style><slot></slot></template>You have no unread notifications</tool-tip>
+</notification-indicator>
+    </div>
+
+    <div class="Header-item mr-0 mr-md-1">
+      <span data-view-component="true" class="position-relative"><a id="gists-header-new-gist" href="https://gist.github.com/" data-view-component="true" class="Link" aria-describedby="tooltip-731d10ad-00bd-4254-b1be-7ca618afd262"><svg aria-label="Create new gist" role="img" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-plus Header-link">
+    <path d="M7.75 2a.75.75 0 0 1 .75.75V7h4.25a.75.75 0 0 1 0 1.5H8.5v4.25a.75.75 0 0 1-1.5 0V8.5H2.75a.75.75 0 0 1 0-1.5H7V2.75A.75.75 0 0 1 7.75 2Z"></path>
+</svg></a>  <tool-tip id="tooltip-731d10ad-00bd-4254-b1be-7ca618afd262" for="gists-header-new-gist" popover="manual" data-direction="s" data-type="description" data-view-component="true" class="sr-only position-absolute" role="tooltip"><template shadowrootmode="open"><style>
+      :host {
+        --tooltip-top: var(--tool-tip-position-top, 0);
+        --tooltip-left: var(--tool-tip-position-left, 0);
+        padding: var(--overlay-paddingBlock-condensed) var(--overlay-padding-condensed) !important;
+        font: var(--text-body-shorthand-small);
+        color: var(--tooltip-fgColor, var(--fgColor-onEmphasis)) !important;
+        text-align: center;
+        text-decoration: none;
+        text-shadow: none;
+        text-transform: none;
+        letter-spacing: normal;
+        word-wrap: break-word;
+        white-space: pre;
+        background: var(--tooltip-bgColor, var(--bgColor-emphasis)) !important;
+        border-radius: var(--borderRadius-medium);
+        border: 0 !important;
+        opacity: 0;
+        max-width: var(--overlay-width-small);
+        word-wrap: break-word;
+        white-space: normal;
+        width: max-content !important;
+        inset: var(--tooltip-top) auto auto var(--tooltip-left) !important;
+        overflow: visible !important;
+        text-wrap: balance;
+      }
+
+      :host(:is(.tooltip-n, .tooltip-nw, .tooltip-ne)) {
+        --tooltip-top: calc(var(--tool-tip-position-top, 0) - var(--overlay-offset, 0.25rem));
+        --tooltip-left: var(--tool-tip-position-left);
+      }
+
+      :host(:is(.tooltip-s, .tooltip-sw, .tooltip-se)) {
+        --tooltip-top: calc(var(--tool-tip-position-top, 0) + var(--overlay-offset, 0.25rem));
+        --tooltip-left: var(--tool-tip-position-left);
+      }
+
+      :host(.tooltip-w) {
+        --tooltip-top: var(--tool-tip-position-top);
+        --tooltip-left: calc(var(--tool-tip-position-left, 0) - var(--overlay-offset, 0.25rem));
+      }
+
+      :host(.tooltip-e) {
+        --tooltip-top: var(--tool-tip-position-top);
+        --tooltip-left: calc(var(--tool-tip-position-left, 0) + var(--overlay-offset, 0.25rem));
+      }
+
+      :host:after{
+        position: absolute;
+        display: block;
+        right: 0;
+        left: 0;
+        height: var(--overlay-offset, 0.25rem);
+        content: "";
+      }
+
+      :host(.tooltip-s):after,
+      :host(.tooltip-se):after,
+      :host(.tooltip-sw):after {
+        bottom: 100%
+      }
+
+      :host(.tooltip-n):after,
+      :host(.tooltip-ne):after,
+      :host(.tooltip-nw):after {
+        top: 100%;
+      }
+
+      @keyframes tooltip-appear {
+        from {
+          opacity: 0;
+        }
+        to {
+          opacity: 1;
+        }
+      }
+
+      :host(:popover-open),
+      :host(:popover-open):before {
+        animation-name: tooltip-appear;
+        animation-duration: .1s;
+        animation-fill-mode: forwards;
+        animation-timing-function: ease-in;
+      }
+
+      :host(.\:popover-open) {
+        animation-name: tooltip-appear;
+        animation-duration: .1s;
+        animation-fill-mode: forwards;
+        animation-timing-function: ease-in;
+      }
+
+      @media (forced-colors: active) {
+        :host {
+          outline: solid 1px transparent;
+        }
+
+        :host:before {
+          display: none;
+        }
+      }
+    </style><slot></slot></template>Create new gist</tool-tip></span>    </div>
+
+    <div class="Header-item position-relative mr-0 d-md-flex " id="user-links">
+      <action-menu data-select-variant="none" data-view-component="true" data-catalyst="" data-ready="true">
+  <focus-group direction="vertical" mnemonics="" retain="">
+    <button data-analytics-event="{&quot;analytics-event&quot;:&quot;{\&quot;category\&quot;:\&quot;Header\&quot;,\&quot;action\&quot;:\&quot;go to profile\&quot;,\&quot;label\&quot;:\&quot;text:Signed in as\&quot;}&quot;}" id="action-menu-ff967e30-0257-4314-99a7-f5c1edfeeb03-button" popovertarget="action-menu-ff967e30-0257-4314-99a7-f5c1edfeeb03-overlay" aria-label="View profile and more" aria-controls="action-menu-ff967e30-0257-4314-99a7-f5c1edfeeb03-list" aria-haspopup="true" type="button" data-view-component="true" class="Header-link Button--invisible Button--small Button">  <span class="Button-content">
+    <span class="Button-label"><img class="avatar avatar-user" src="./index_files/247335722" width="20" height="20" alt="@vsd07371-bot"></span>
+  </span>
+    <span class="Button-visual Button-trailingAction">
+      <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-triangle-down Header-link">
+    <path d="m4.427 7.427 3.396 3.396a.25.25 0 0 0 .354 0l3.396-3.396A.25.25 0 0 0 11.396 7H4.604a.25.25 0 0 0-.177.427Z"></path>
+</svg>
+    </span>
+</button>
+
+
+<anchored-position data-target="action-menu.overlay" id="action-menu-ff967e30-0257-4314-99a7-f5c1edfeeb03-overlay" anchor="action-menu-ff967e30-0257-4314-99a7-f5c1edfeeb03-button" align="start" side="outside-bottom" anchor-offset="normal" popover="auto" data-view-component="true" style="inset: 32px auto auto 0px;">
+  <div data-view-component="true" class="Overlay Overlay--size-auto">
+    
+      <div data-view-component="true" class="Overlay-body Overlay-body--paddingNone">          <action-list data-catalyst="">
+  <div data-view-component="true">
+    <ul aria-labelledby="action-menu-ff967e30-0257-4314-99a7-f5c1edfeeb03-button" id="action-menu-ff967e30-0257-4314-99a7-f5c1edfeeb03-list" role="menu" data-view-component="true" class="ActionListWrap--inset ActionListWrap">
+        <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
+    
+    
+    <a tabindex="-1" data-analytics-event="{&quot;analytics-event&quot;:&quot;{\&quot;category\&quot;:\&quot;Header\&quot;,\&quot;action\&quot;:\&quot;go to profile\&quot;,\&quot;label\&quot;:\&quot;text:Signed in as\&quot;}&quot;}" id="item-99c57395-8812-4eb9-b53a-01b3c11c856a" href="https://gist.github.com/vsd07371-bot" role="menuitem" data-view-component="true" class="ActionListContent">
+      
+        <span data-view-component="true" class="ActionListItem-label">
+                  Signed in as <span data-view-component="true" class="Truncate text-bold">
+    <span style="max-width: 300px;" data-view-component="true" class="Truncate-text">vsd07371-bot</span>
+</span>
+</span>      
+</a>
+  
+</li>
+        <li role="presentation" aria-hidden="true" data-view-component="true" class="ActionList-sectionDivider"></li>
+        <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
+    
+    
+    <a tabindex="-1" data-analytics-event="{&quot;analytics-event&quot;:&quot;{\&quot;category\&quot;:\&quot;Header\&quot;,\&quot;action\&quot;:\&quot;go to your gists\&quot;,\&quot;label\&quot;:\&quot;text:your gists\&quot;}&quot;}" id="item-23068f15-f8fa-483a-a6ce-8d62e0693c29" href="https://gist.github.com/vsd07371-bot" role="menuitem" data-view-component="true" class="ActionListContent">
+      
+        <span data-view-component="true" class="ActionListItem-label">
+                  Your gists
+
+</span>      
+</a>
+  
+</li>
+        <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
+    
+    
+    <a tabindex="-1" data-analytics-event="{&quot;analytics-event&quot;:&quot;{\&quot;category\&quot;:\&quot;Header\&quot;,\&quot;action\&quot;:\&quot;go to starred gists\&quot;,\&quot;label\&quot;:\&quot;text:starred gists\&quot;}&quot;}" id="item-3c4b59e9-9f8f-4a8a-b621-d84edbd5fb31" href="https://gist.github.com/vsd07371-bot/starred" role="menuitem" data-view-component="true" class="ActionListContent">
+      
+        <span data-view-component="true" class="ActionListItem-label">
+                  Starred gists
+
+</span>      
+</a>
+  
+</li>
+        <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
+    
+    
+    <a tabindex="-1" data-analytics-event="{&quot;analytics-event&quot;:&quot;{\&quot;category\&quot;:\&quot;Header\&quot;,\&quot;action\&quot;:\&quot;go to help\&quot;,\&quot;label\&quot;:\&quot;text:help\&quot;}&quot;}" id="item-01a2c3da-d456-44e3-8db6-6e4efe2313de" href="https://docs.github.com/" role="menuitem" data-view-component="true" class="ActionListContent">
+      
+        <span data-view-component="true" class="ActionListItem-label">
+                  Help
+
+</span>      
+</a>
+  
+</li>
+        <li role="presentation" aria-hidden="true" data-view-component="true" class="ActionList-sectionDivider"></li>
+        <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
+    
+    
+    <a tabindex="-1" data-analytics-event="{&quot;analytics-event&quot;:&quot;{\&quot;category\&quot;:\&quot;Header\&quot;,\&quot;action\&quot;:\&quot;go to profile\&quot;,\&quot;label\&quot;:\&quot;text:your profile\&quot;}&quot;}" id="item-af6d898d-3a2f-4aae-9bae-5196c0bd0703" href="https://github.com/vsd07371-bot" role="menuitem" data-view-component="true" class="ActionListContent">
+      
+        <span data-view-component="true" class="ActionListItem-label">
+                  Your GitHub profile
+
+</span>      
+</a>
+  
+</li>
+        <li role="presentation" aria-hidden="true" data-view-component="true" class="ActionList-sectionDivider"></li>
+        <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
+    <!-- '"` --><!-- </textarea></xmp> --><form role="none" action="https://gist.github.com/auth/github/logout" accept-charset="UTF-8" method="post"><input type="hidden" name="authenticity_token" value="EkerWeAiDWyL8GRpXglWjQMSBjUAkqphP7iUnZIjSKcuDCuQY1XRSCta5bp_cXpDpxL99vJzm1j_z8xaFDQmRw" autocomplete="off">
+        <input type="hidden" data-list-item-input="true" data-view-component="true">
+    
+    
+    <button tabindex="-1" data-turbo="false" data-analytics-event="{&quot;analytics-event&quot;:&quot;{\&quot;category\&quot;:\&quot;Header\&quot;,\&quot;action\&quot;:\&quot;sign out\&quot;,\&quot;label\&quot;:\&quot;text:sign out\&quot;}&quot;}" id="item-27e59d05-3554-4fb4-9f07-c7763856b16f" type="submit" role="menuitem" data-view-component="true" class="ActionListContent">
+      
+        <span data-view-component="true" class="ActionListItem-label">
+                  Sign out
+
+</span>      
+</button>
+</form>  
+</li>
+</ul>    
+</div></action-list>
+
+
+</div>
+      
+</div></anchored-position>  </focus-group>
+</action-menu>    </div>
+</div>
+
+
+
+      <div hidden="hidden" data-view-component="true" class="js-stale-session-flash stale-session-flash flash flash-warn flash-full">
+  
+        <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-alert">
+    <path d="M6.457 1.047c.659-1.234 2.427-1.234 3.086 0l6.082 11.378A1.75 1.75 0 0 1 14.082 15H1.918a1.75 1.75 0 0 1-1.543-2.575Zm1.763.707a.25.25 0 0 0-.44 0L1.698 13.132a.25.25 0 0 0 .22.368h12.164a.25.25 0 0 0 .22-.368Zm.53 3.996v2.5a.75.75 0 0 1-1.5 0v-2.5a.75.75 0 0 1 1.5 0ZM9 11a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z"></path>
+</svg>
+        <span class="js-stale-session-flash-signed-in" hidden="">You signed in with another tab or window. <a class="Link--inTextBlock" href="https://gist.github.com/search?q=index.html">Reload</a> to refresh your session.</span>
+        <span class="js-stale-session-flash-signed-out" hidden="">You signed out in another tab or window. <a class="Link--inTextBlock" href="https://gist.github.com/search?q=index.html">Reload</a> to refresh your session.</span>
+        <span class="js-stale-session-flash-switched" hidden="">You switched accounts on another tab or window. <a class="Link--inTextBlock" href="https://gist.github.com/search?q=index.html">Reload</a> to refresh your session.</span>
+
+    <button id="icon-button-9843f2c1-8e8e-475e-b8dc-78510684f65b" aria-labelledby="tooltip-4773ee81-86fc-41dd-ab0a-057b4eca41be" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--medium flash-close js-flash-close">  <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-x Button-visual">
+    <path d="M3.72 3.72a.75.75 0 0 1 1.06 0L8 6.94l3.22-3.22a.749.749 0 0 1 1.275.326.749.749 0 0 1-.215.734L9.06 8l3.22 3.22a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L8 9.06l-3.22 3.22a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042L6.94 8 3.72 4.78a.75.75 0 0 1 0-1.06Z"></path>
+</svg>
+</button><tool-tip id="tooltip-4773ee81-86fc-41dd-ab0a-057b4eca41be" for="icon-button-9843f2c1-8e8e-475e-b8dc-78510684f65b" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute" aria-hidden="true" role="tooltip"><template shadowrootmode="open"><style>
+      :host {
+        --tooltip-top: var(--tool-tip-position-top, 0);
+        --tooltip-left: var(--tool-tip-position-left, 0);
+        padding: var(--overlay-paddingBlock-condensed) var(--overlay-padding-condensed) !important;
+        font: var(--text-body-shorthand-small);
+        color: var(--tooltip-fgColor, var(--fgColor-onEmphasis)) !important;
+        text-align: center;
+        text-decoration: none;
+        text-shadow: none;
+        text-transform: none;
+        letter-spacing: normal;
+        word-wrap: break-word;
+        white-space: pre;
+        background: var(--tooltip-bgColor, var(--bgColor-emphasis)) !important;
+        border-radius: var(--borderRadius-medium);
+        border: 0 !important;
+        opacity: 0;
+        max-width: var(--overlay-width-small);
+        word-wrap: break-word;
+        white-space: normal;
+        width: max-content !important;
+        inset: var(--tooltip-top) auto auto var(--tooltip-left) !important;
+        overflow: visible !important;
+        text-wrap: balance;
+      }
+
+      :host(:is(.tooltip-n, .tooltip-nw, .tooltip-ne)) {
+        --tooltip-top: calc(var(--tool-tip-position-top, 0) - var(--overlay-offset, 0.25rem));
+        --tooltip-left: var(--tool-tip-position-left);
+      }
+
+      :host(:is(.tooltip-s, .tooltip-sw, .tooltip-se)) {
+        --tooltip-top: calc(var(--tool-tip-position-top, 0) + var(--overlay-offset, 0.25rem));
+        --tooltip-left: var(--tool-tip-position-left);
+      }
+
+      :host(.tooltip-w) {
+        --tooltip-top: var(--tool-tip-position-top);
+        --tooltip-left: calc(var(--tool-tip-position-left, 0) - var(--overlay-offset, 0.25rem));
+      }
+
+      :host(.tooltip-e) {
+        --tooltip-top: var(--tool-tip-position-top);
+        --tooltip-left: calc(var(--tool-tip-position-left, 0) + var(--overlay-offset, 0.25rem));
+      }
+
+      :host:after{
+        position: absolute;
+        display: block;
+        right: 0;
+        left: 0;
+        height: var(--overlay-offset, 0.25rem);
+        content: "";
+      }
+
+      :host(.tooltip-s):after,
+      :host(.tooltip-se):after,
+      :host(.tooltip-sw):after {
+        bottom: 100%
+      }
+
+      :host(.tooltip-n):after,
+      :host(.tooltip-ne):after,
+      :host(.tooltip-nw):after {
+        top: 100%;
+      }
+
+      @keyframes tooltip-appear {
+        from {
+          opacity: 0;
+        }
+        to {
+          opacity: 1;
+        }
+      }
+
+      :host(:popover-open),
+      :host(:popover-open):before {
+        animation-name: tooltip-appear;
+        animation-duration: .1s;
+        animation-fill-mode: forwards;
+        animation-timing-function: ease-in;
+      }
+
+      :host(.\:popover-open) {
+        animation-name: tooltip-appear;
+        animation-duration: .1s;
+        animation-fill-mode: forwards;
+        animation-timing-function: ease-in;
+      }
+
+      @media (forced-colors: active) {
+        :host {
+          outline: solid 1px transparent;
+        }
+
+        :host:before {
+          display: none;
+        }
+      }
+    </style><slot></slot></template>Dismiss alert</tool-tip>
+
+
+  
+</div>
+        
+          
+    </div>
+
+  <div id="start-of-content" class="show-on-focus"></div>
+
+
+
+
+
+
+
+
+    <div id="js-flash-container" class="flash-container" data-turbo-replace="">
+
+
+
+
+  <template class="js-flash-template"></template>
+</div>
+
+
+    
+  <notification-shelf-watcher data-base-url="https://github.com/notifications/beta/shelf" data-channel="eyJjIjoibm90aWZpY2F0aW9uLWNoYW5nZWQ6MjQ3MzM1NzIyIiwidCI6MTc2OTU4MDY4MX0=--aeb1a889431dca1e61188839bf1741f9ff63d2ffa51ade10b57d9e0d9be4cffd" data-view-component="true" class="js-socket-channel" data-refresh-delay="500" data-catalyst="" data-throttle-delay="5000"></notification-shelf-watcher>
+  <div hidden="" data-initial="" data-target="notification-shelf-watcher.placeholder"></div>
+
+
+
+
+
+
+  <div class="application-main " data-commit-hovercards-enabled="" data-discussion-hovercards-enabled="" data-issue-and-pr-hovercards-enabled="" data-project-hovercards-enabled="">
+        <div itemscope="" itemtype="http://schema.org/Code">
+    <main id="gist-pjax-container">
+      
+<div class="gisthead pagehead pb-0 pt-3 mb-4">
+  <div class="px-0">
+    
+  <div class="gistsearch-head d-flex flex-items-center px-3">
+    <h1 class="p-0 ml-0 mr-6"><label for="search-query">Search</label></h1>
+    <!-- '"` --><!-- </textarea></xmp> --><form id="search_form" class="d-flex flex-auto" data-turbo="false" action="https://gist.github.com/search" accept-charset="UTF-8" method="get">
+      <input class="form-control input-block" type="text" id="search-query" name="q" value="index.html" autocapitalize="off" autofocus="">
+      <input type="hidden" name="ref" value="searchresults">
+      <button type="submit" data-view-component="true" class="flex-shrink-0 Button--secondary Button--medium Button ml-2">  <span class="Button-content">
+    <span class="Button-label">Search</span>
+  </span>
+</button>
+
+</form>  </div>
+
+  </div>
+</div>
+
+<div class="container-lg px-3">
+  <div class="repository-content gist-content">
+    
+    <div class="gutter d-flex">
+      <div class="col-4 gistsearch-aside">
+          <div class="border rounded-2 p-3 mb-3 d-none d-md-block">
+    <h2 class="d-inline-block f5 mb-2">
+      Languages
+    </h2>
+
+    <ul class="filter-list small" data-pjax="">
+        <li>
+            <span class="bar" style="width: 29%;"></span>
+
+            <a class="filter-item" href="https://gist.github.com/search?l=HTML&amp;q=index.html">
+              <span class="count">494,748</span>
+              HTML
+</a>        </li>
+        <li>
+            <span class="bar" style="width: 17%;"></span>
+
+            <a class="filter-item" href="https://gist.github.com/search?l=Markdown&amp;q=index.html">
+              <span class="count">283,646</span>
+              Markdown
+</a>        </li>
+        <li>
+            <span class="bar" style="width: 15%;"></span>
+
+            <a class="filter-item" href="https://gist.github.com/search?l=JavaScript&amp;q=index.html">
+              <span class="count">255,903</span>
+              JavaScript
+</a>        </li>
+        <li>
+            <span class="bar" style="width: 13%;"></span>
+
+            <a class="filter-item" href="https://gist.github.com/search?l=CSS&amp;q=index.html">
+              <span class="count">213,813</span>
+              CSS
+</a>        </li>
+        <li>
+            <span class="bar" style="width: 5%;"></span>
+
+            <a class="filter-item" href="https://gist.github.com/search?l=JSON&amp;q=index.html">
+              <span class="count">83,701</span>
+              JSON
+</a>        </li>
+        <li>
+            <span class="bar" style="width: 4%;"></span>
+
+            <a class="filter-item" href="https://gist.github.com/search?l=Jupyter+Notebook&amp;q=index.html">
+              <span class="count">66,972</span>
+              Jupyter Notebook
+</a>        </li>
+        <li>
+            <span class="bar" style="width: 3%;"></span>
+
+            <a class="filter-item" href="https://gist.github.com/search?l=Text&amp;q=index.html">
+              <span class="count">57,919</span>
+              Text
+</a>        </li>
+        <li>
+            <span class="bar" style="width: 4px;"></span>
+
+            <a class="filter-item" href="https://gist.github.com/search?l=SCSS&amp;q=index.html">
+              <span class="count">36,004</span>
+              SCSS
+</a>        </li>
+        <li>
+            <span class="bar" style="width: 4px;"></span>
+
+            <a class="filter-item" href="https://gist.github.com/search?l=CSV&amp;q=index.html">
+              <span class="count">22,106</span>
+              CSV
+</a>        </li>
+        <li>
+            <span class="bar" style="width: 4px;"></span>
+
+            <a class="filter-item" href="https://gist.github.com/search?l=Python&amp;q=index.html">
+              <span class="count">21,622</span>
+              Python
+</a>        </li>
+    </ul>
+  </div>
+
+  <!-- Gist search is not responsive so explicitly check the page variable -->
+    <div class="px-2 pt-2 d-flex d-md-none flex-items-center">
+      <label for="codesearch_select_language" class="col-3 text-small px-2">Language</label>
+      <details-toggle data-catalyst="">
+    <details id="codesearch_select_language" data-target="details-toggle.detailsTarget" data-view-component="true" class="dropdown details-overlay details-reset mr-2 col-9">
+        <summary aria_label_open="Close" aria_label_closed="Open" role="button" data-target="details-toggle.summaryTarget" data-action="click:details-toggle#toggle" data-aria-label-closed="Open" data-aria-label-open="Close" aria-expanded="false" aria-label="Open" data-view-component="true" class="btn width-full">    Any
+          <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-triangle-down float-right">
+    <path d="m4.427 7.427 3.396 3.396a.25.25 0 0 0 .354 0l3.396-3.396A.25.25 0 0 0 11.396 7H4.604a.25.25 0 0 0-.177.427Z"></path>
+</svg>
+</summary>
+      <div data-view-component="true">    <details-menu role="menu" data-view-component="true" class="dropdown-menu dropdown-menu-se">
+
+      <a href="https://gist.github.com/search?q=index.html" role="menuitem" data-view-component="true" class="dropdown-item">Any</a>
+      <a href="https://gist.github.com/search?l=HTML&amp;q=index.html" role="menuitem" data-view-component="true" class="dropdown-item">HTML</a>
+      <a href="https://gist.github.com/search?l=Markdown&amp;q=index.html" role="menuitem" data-view-component="true" class="dropdown-item">Markdown</a>
+      <a href="https://gist.github.com/search?l=JavaScript&amp;q=index.html" role="menuitem" data-view-component="true" class="dropdown-item">JavaScript</a>
+      <a href="https://gist.github.com/search?l=CSS&amp;q=index.html" role="menuitem" data-view-component="true" class="dropdown-item">CSS</a>
+      <a href="https://gist.github.com/search?l=JSON&amp;q=index.html" role="menuitem" data-view-component="true" class="dropdown-item">JSON</a>
+      <a href="https://gist.github.com/search?l=Jupyter+Notebook&amp;q=index.html" role="menuitem" data-view-component="true" class="dropdown-item">Jupyter Notebook</a>
+      <a href="https://gist.github.com/search?l=Text&amp;q=index.html" role="menuitem" data-view-component="true" class="dropdown-item">Text</a>
+      <a href="https://gist.github.com/search?l=SCSS&amp;q=index.html" role="menuitem" data-view-component="true" class="dropdown-item">SCSS</a>
+      <a href="https://gist.github.com/search?l=CSV&amp;q=index.html" role="menuitem" data-view-component="true" class="dropdown-item">CSV</a>
+      <a href="https://gist.github.com/search?l=Python&amp;q=index.html" role="menuitem" data-view-component="true" class="dropdown-item">Python</a>
+</details-menu>
+</div>
+</details></details-toggle>
+    </div>
+
+
+      </div>
+
+      <div class="col-8">
+        <div class="pb-3 mb-3 border-bottom">
+          <h3>
+            <div class="d-flex flex-column flex-md-row flex-justify-between position-relative">
+              <h3>
+    871,661 gist results
+
+
+</h3>
+
+                <action-menu data-select-variant="single" data-dynamic-label="" data-dynamic-label-prefix="Sort" data-view-component="true" data-catalyst="" data-ready="true">
+  <focus-group direction="vertical" mnemonics="" retain="">
+    <button id="action-menu-3d1bfdab-3a8a-436f-a1a9-54586c2013f6-button" popovertarget="action-menu-3d1bfdab-3a8a-436f-a1a9-54586c2013f6-overlay" aria-controls="action-menu-3d1bfdab-3a8a-436f-a1a9-54586c2013f6-list" aria-haspopup="true" type="button" data-view-component="true" class="Button--secondary Button--small Button">  <span class="Button-content">
+    <span class="Button-label"><span class="color-fg-muted">Sort:</span><span>
+          Best match
+</span></span>
+  </span>
+    <span class="Button-visual Button-trailingAction">
+      <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-triangle-down">
+    <path d="m4.427 7.427 3.396 3.396a.25.25 0 0 0 .354 0l3.396-3.396A.25.25 0 0 0 11.396 7H4.604a.25.25 0 0 0-.177.427Z"></path>
+</svg>
+    </span>
+</button>
+
+
+<anchored-position data-target="action-menu.overlay" id="action-menu-3d1bfdab-3a8a-436f-a1a9-54586c2013f6-overlay" anchor="action-menu-3d1bfdab-3a8a-436f-a1a9-54586c2013f6-button" align="end" side="outside-bottom" anchor-offset="normal" popover="auto" data-view-component="true" style="inset: 36px auto auto 642.656px;">
+  <div data-view-component="true" class="Overlay Overlay--size-auto">
+    
+      <div data-view-component="true" class="Overlay-body Overlay-body--paddingNone">          <action-list data-catalyst="">
+  <div data-view-component="true">
+    <ul aria-labelledby="action-menu-3d1bfdab-3a8a-436f-a1a9-54586c2013f6-button" id="action-menu-3d1bfdab-3a8a-436f-a1a9-54586c2013f6-list" role="menu" data-view-component="true" class="ActionListWrap--inset ActionListWrap">
+        <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
+    
+    
+    <a tabindex="-1" id="item-2b544370-7ecf-4489-886a-38434c6f6f29" href="https://gist.github.com/search?o=desc&amp;q=index.html&amp;s=" role="menuitemradio" aria-checked="true" data-view-component="true" class="ActionListContent">
+        <span class="ActionListItem-visual ActionListItem-action--leading">
+          <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-check ActionListItem-singleSelectCheckmark">
+    <path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"></path>
+</svg>
+        </span>
+      
+        <span data-view-component="true" class="ActionListItem-label">
+          Best match
+</span>      
+</a>
+  
+</li>
+        <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
+    
+    
+    <a tabindex="-1" id="item-a9f047c8-c402-4295-8a01-f64b14f56180" href="https://gist.github.com/search?o=desc&amp;q=index.html&amp;s=stars" role="menuitemradio" aria-checked="false" data-view-component="true" class="ActionListContent">
+        <span class="ActionListItem-visual ActionListItem-action--leading">
+          <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-check ActionListItem-singleSelectCheckmark">
+    <path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"></path>
+</svg>
+        </span>
+      
+        <span data-view-component="true" class="ActionListItem-label">
+          Most stars
+</span>      
+</a>
+  
+</li>
+        <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
+    
+    
+    <a tabindex="-1" id="item-f1f37e12-34f7-4678-88ba-f71e0be14ed0" href="https://gist.github.com/search?o=asc&amp;q=index.html&amp;s=stars" role="menuitemradio" aria-checked="false" data-view-component="true" class="ActionListContent">
+        <span class="ActionListItem-visual ActionListItem-action--leading">
+          <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-check ActionListItem-singleSelectCheckmark">
+    <path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"></path>
+</svg>
+        </span>
+      
+        <span data-view-component="true" class="ActionListItem-label">
+          Fewest stars
+</span>      
+</a>
+  
+</li>
+        <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
+    
+    
+    <a tabindex="-1" id="item-ba162e28-b61d-4006-8f88-36fe63941faa" href="https://gist.github.com/search?o=desc&amp;q=index.html&amp;s=forks" role="menuitemradio" aria-checked="false" data-view-component="true" class="ActionListContent">
+        <span class="ActionListItem-visual ActionListItem-action--leading">
+          <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-check ActionListItem-singleSelectCheckmark">
+    <path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"></path>
+</svg>
+        </span>
+      
+        <span data-view-component="true" class="ActionListItem-label">
+          Most forks
+</span>      
+</a>
+  
+</li>
+        <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
+    
+    
+    <a tabindex="-1" id="item-e80a1113-3241-4fc3-9411-a6f1bd0027ef" href="https://gist.github.com/search?o=asc&amp;q=index.html&amp;s=forks" role="menuitemradio" aria-checked="false" data-view-component="true" class="ActionListContent">
+        <span class="ActionListItem-visual ActionListItem-action--leading">
+          <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-check ActionListItem-singleSelectCheckmark">
+    <path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"></path>
+</svg>
+        </span>
+      
+        <span data-view-component="true" class="ActionListItem-label">
+          Fewest forks
+</span>      
+</a>
+  
+</li>
+        <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
+    
+    
+    <a tabindex="-1" id="item-d079267a-ab2b-4fdc-b9f1-05bca4952c68" href="https://gist.github.com/search?o=desc&amp;q=index.html&amp;s=updated" role="menuitemradio" aria-checked="false" data-view-component="true" class="ActionListContent">
+        <span class="ActionListItem-visual ActionListItem-action--leading">
+          <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-check ActionListItem-singleSelectCheckmark">
+    <path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"></path>
+</svg>
+        </span>
+      
+        <span data-view-component="true" class="ActionListItem-label">
+          Recently updated
+</span>      
+</a>
+  
+</li>
+        <li data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
+    
+    
+    <a tabindex="-1" id="item-5c23e492-42ac-4bbe-bf37-e59e1288b144" href="https://gist.github.com/search?o=asc&amp;q=index.html&amp;s=updated" role="menuitemradio" aria-checked="false" data-view-component="true" class="ActionListContent">
+        <span class="ActionListItem-visual ActionListItem-action--leading">
+          <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-check ActionListItem-singleSelectCheckmark">
+    <path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"></path>
+</svg>
+        </span>
+      
+        <span data-view-component="true" class="ActionListItem-label">
+          Least recently updated
+</span>      
+</a>
+  
+</li>
+</ul>    
+</div></action-list>
+
+
+</div>
+      
+</div></anchored-position>  </focus-group>
+</action-menu>            </div>
+          </h3>
+        </div>
+
+          
+    <div class="gist-snippet">
+      <div class="gist-snippet-meta d-flex flex-lg-row flex-column width-full">
+        <ul class="col-lg-5 col-12 flex-order-2 f6 mt-lg-0 mt-3 mb-lg-0 mb-2 d-flex flex-lg-justify-end">
+          <li class="d-inline-block mr-lg-3 mr-2">
+            <a class="Link--muted" href="https://gist.github.com/sirishkumargists/5555962">
+              <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code-square">
+    <path d="M0 1.75C0 .784.784 0 1.75 0h12.5C15.216 0 16 .784 16 1.75v12.5A1.75 1.75 0 0 1 14.25 16H1.75A1.75 1.75 0 0 1 0 14.25Zm1.75-.25a.25.25 0 0 0-.25.25v12.5c0 .138.112.25.25.25h12.5a.25.25 0 0 0 .25-.25V1.75a.25.25 0 0 0-.25-.25Zm7.47 3.97a.75.75 0 0 1 1.06 0l2 2a.75.75 0 0 1 0 1.06l-2 2a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L10.69 8 9.22 6.53a.75.75 0 0 1 0-1.06ZM6.78 6.53 5.31 8l1.47 1.47a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215l-2-2a.75.75 0 0 1 0-1.06l2-2a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042Z"></path>
+</svg>
+              1 file
+            </a>
+          </li>
+          <li class="d-inline-block mr-lg-3 mr-2">
+            <a class="Link--muted" href="https://gist.github.com/sirishkumargists/5555962/forks">
+              <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-repo-forked">
+    <path d="M5 5.372v.878c0 .414.336.75.75.75h4.5a.75.75 0 0 0 .75-.75v-.878a2.25 2.25 0 1 1 1.5 0v.878a2.25 2.25 0 0 1-2.25 2.25h-1.5v2.128a2.251 2.251 0 1 1-1.5 0V8.5h-1.5A2.25 2.25 0 0 1 3.5 6.25v-.878a2.25 2.25 0 1 1 1.5 0ZM5 3.25a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Zm6.75.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm-3 8.75a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Z"></path>
+</svg>
+              3 forks
+            </a>
+          </li>
+            <li class="d-inline-block mr-lg-3 mr-2">
+              <a class="Link--muted" href="https://gist.github.com/sirishkumargists/5555962#comments">
+                <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-comment">
+    <path d="M1 2.75C1 1.784 1.784 1 2.75 1h10.5c.966 0 1.75.784 1.75 1.75v7.5A1.75 1.75 0 0 1 13.25 12H9.06l-2.573 2.573A1.458 1.458 0 0 1 4 13.543V12H2.75A1.75 1.75 0 0 1 1 10.25Zm1.75-.25a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h2a.75.75 0 0 1 .75.75v2.19l2.72-2.72a.749.749 0 0 1 .53-.22h4.5a.25.25 0 0 0 .25-.25v-7.5a.25.25 0 0 0-.25-.25Z"></path>
+</svg>
+                4 comments
+              </a>
+            </li>
+          <li class="d-inline-block">
+            <a class="Link--muted" href="https://gist.github.com/sirishkumargists/5555962/stargazers">
+              <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-star">
+    <path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Zm0 2.445L6.615 5.5a.75.75 0 0 1-.564.41l-3.097.45 2.24 2.184a.75.75 0 0 1 .216.664l-.528 3.084 2.769-1.456a.75.75 0 0 1 .698 0l2.77 1.456-.53-3.084a.75.75 0 0 1 .216-.664l2.24-2.183-3.096-.45a.75.75 0 0 1-.564-.41L8 2.694Z"></path>
+</svg>
+              0 stars
+            </a>
+          </li>
+        </ul>
+        <div class="flex-order-1 col-lg-7 col-12 d-flex">
+          <div class="d-lg-inline-block d-none v-align-top mt-1">
+              <a class="d-inline-block" data-hovercard-type="user" data-hovercard-url="/users/sirishkumargists/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://gist.github.com/sirishkumargists" aria-keyshortcuts="Alt+ArrowUp"><img class=" avatar-user" src="./index_files/4398471" width="30" height="30" alt="@sirishkumargists"></a>
+          </div>
+          <div class="d-inline-block px-lg-2 px-0">
+            <span>
+                <a data-hovercard-type="user" data-hovercard-url="/users/sirishkumargists/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://gist.github.com/sirishkumargists" aria-keyshortcuts="Alt+ArrowUp">sirishkumargists</a>
+                / <a href="https://gist.github.com/sirishkumargists/5555962"><strong class="css-truncate-target">index.html</strong></a>
+            </span>
+            <div class="color-fg-muted f6">
+              Created
+              <relative-time tense="past" datetime="2013-05-10T22:57:08+05:30" data-view-component="true" title="May 10, 2013, 10:57 PM GMT+5:30"><template shadowrootmode="open">13 years ago</template>May 10, 2013 22:57</relative-time>
+            </div>
+              <span class="f6 color-fg-muted">
+                HTML: index.html
+              </span>
+          </div>
+        </div>
+      </div>
+        <div class="js-gist-file-update-container js-task-list-container">
+  <div id="file-index-html" class="file my-2">
+    
+    <div itemprop="text" class="Box-body p-0 blob-wrapper data type-html  gist-border-0" style="overflow: auto" tabindex="0" role="region" aria-label="index.html content, created by sirishkumargists on 10:57PM on May 10, 2013.">
+
+        
+<div class="js-blob-code-container blob-code-content">
+
+  <template class="js-file-alert-template"></template>
+<template class="js-line-alert-template"></template>
+
+  <table data-hpc="" class="highlight tab-size js-file-line-container" data-tab-size="4" data-paste-markdown-skip="" data-tagsearch-path="index.html">
+        <tbody><tr>
+          <td id="file-index-html-L1" class="blob-num js-line-number js-blob-rnum" data-line-number="1"></td>
+          <td id="file-index-html-LC1" class="blob-code blob-code-inner js-file-line"><span class="pl-kos">&lt;</span><span class="pl-ent">html</span><span class="pl-kos">&gt;</span></td>
+        </tr>
+        <tr>
+          <td id="file-index-html-L2" class="blob-num js-line-number js-blob-rnum" data-line-number="2"></td>
+          <td id="file-index-html-LC2" class="blob-code blob-code-inner js-file-line"><span class="pl-kos">&lt;</span><span class="pl-ent">head</span><span class="pl-kos">&gt;</span></td>
+        </tr>
+        <tr>
+          <td id="file-index-html-L3" class="blob-num js-line-number js-blob-rnum" data-line-number="3"></td>
+          <td id="file-index-html-LC3" class="blob-code blob-code-inner js-file-line">	<span class="pl-kos">&lt;</span><span class="pl-ent">title</span><span class="pl-kos">&gt;</span><span class="pl-kos">&lt;/</span><span class="pl-ent">title</span><span class="pl-kos">&gt;</span></td>
+        </tr>
+        <tr>
+          <td id="file-index-html-L4" class="blob-num js-line-number js-blob-rnum" data-line-number="4"></td>
+          <td id="file-index-html-LC4" class="blob-code blob-code-inner js-file-line"><span class="pl-kos">&lt;/</span><span class="pl-ent">head</span><span class="pl-kos">&gt;</span></td>
+        </tr>
+        <tr>
+          <td id="file-index-html-L5" class="blob-num js-line-number js-blob-rnum" data-line-number="5"></td>
+          <td id="file-index-html-LC5" class="blob-code blob-code-inner js-file-line"><span class="pl-kos">&lt;</span><span class="pl-ent">body</span><span class="pl-kos">&gt;</span></td>
+        </tr>
+        <tr>
+          <td id="file-index-html-L6" class="blob-num js-line-number js-blob-rnum" data-line-number="6"></td>
+          <td id="file-index-html-LC6" class="blob-code blob-code-inner js-file-line">	<span class="pl-kos">&lt;</span><span class="pl-ent">div</span><span class="pl-kos">&gt;</span></td>
+        </tr>
+        <tr>
+          <td id="file-index-html-L7" class="blob-num js-line-number js-blob-rnum" data-line-number="7"></td>
+          <td id="file-index-html-LC7" class="blob-code blob-code-inner js-file-line">		<span class="pl-kos">&lt;</span><span class="pl-ent">h1</span> <span class="pl-c1">class</span>="<span class="pl-s">container</span>"<span class="pl-kos">&gt;</span>Welcome to my website<span class="pl-kos">&lt;/</span><span class="pl-ent">h1</span><span class="pl-kos">&gt;</span></td>
+        </tr>
+        <tr>
+          <td id="file-index-html-L8" class="blob-num js-line-number js-blob-rnum" data-line-number="8"></td>
+          <td id="file-index-html-LC8" class="blob-code blob-code-inner js-file-line">	<span class="pl-kos">&lt;/</span><span class="pl-ent">div</span><span class="pl-kos">&gt;</span></td>
+        </tr>
+        <tr>
+          <td id="file-index-html-L9" class="blob-num js-line-number js-blob-rnum" data-line-number="9"></td>
+          <td id="file-index-html-LC9" class="blob-code blob-code-inner js-file-line"><span class="pl-kos">&lt;/</span><span class="pl-ent">body</span><span class="pl-kos">&gt;</span></td>
+        </tr>
+        <tr>
+          <td id="file-index-html-L10" class="blob-num js-line-number js-blob-rnum" data-line-number="10"></td>
+          <td id="file-index-html-LC10" class="blob-code blob-code-inner js-file-line"><span class="pl-kos">&lt;/</span><span class="pl-ent">html</span><span class="pl-kos">&gt;</span></td>
+        </tr>
+  </tbody></table>
+</div>
+
+
+    </div>
+
+  </div>
+</div>
+
+    </div>
+
+          
+    <div class="gist-snippet">
+      <div class="gist-snippet-meta d-flex flex-lg-row flex-column width-full">
+        <ul class="col-lg-5 col-12 flex-order-2 f6 mt-lg-0 mt-3 mb-lg-0 mb-2 d-flex flex-lg-justify-end">
+          <li class="d-inline-block mr-lg-3 mr-2">
+            <a class="Link--muted" href="https://gist.github.com/marczhermo/6850581">
+              <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code-square">
+    <path d="M0 1.75C0 .784.784 0 1.75 0h12.5C15.216 0 16 .784 16 1.75v12.5A1.75 1.75 0 0 1 14.25 16H1.75A1.75 1.75 0 0 1 0 14.25Zm1.75-.25a.25.25 0 0 0-.25.25v12.5c0 .138.112.25.25.25h12.5a.25.25 0 0 0 .25-.25V1.75a.25.25 0 0 0-.25-.25Zm7.47 3.97a.75.75 0 0 1 1.06 0l2 2a.75.75 0 0 1 0 1.06l-2 2a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L10.69 8 9.22 6.53a.75.75 0 0 1 0-1.06ZM6.78 6.53 5.31 8l1.47 1.47a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215l-2-2a.75.75 0 0 1 0-1.06l2-2a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042Z"></path>
+</svg>
+              1 file
+            </a>
+          </li>
+          <li class="d-inline-block mr-lg-3 mr-2">
+            <a class="Link--muted" href="https://gist.github.com/marczhermo/6850581/forks">
+              <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-repo-forked">
+    <path d="M5 5.372v.878c0 .414.336.75.75.75h4.5a.75.75 0 0 0 .75-.75v-.878a2.25 2.25 0 1 1 1.5 0v.878a2.25 2.25 0 0 1-2.25 2.25h-1.5v2.128a2.251 2.251 0 1 1-1.5 0V8.5h-1.5A2.25 2.25 0 0 1 3.5 6.25v-.878a2.25 2.25 0 1 1 1.5 0ZM5 3.25a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Zm6.75.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm-3 8.75a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Z"></path>
+</svg>
+              0 forks
+            </a>
+          </li>
+            <li class="d-inline-block mr-lg-3 mr-2">
+              <a class="Link--muted" href="https://gist.github.com/marczhermo/6850581#comments">
+                <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-comment">
+    <path d="M1 2.75C1 1.784 1.784 1 2.75 1h10.5c.966 0 1.75.784 1.75 1.75v7.5A1.75 1.75 0 0 1 13.25 12H9.06l-2.573 2.573A1.458 1.458 0 0 1 4 13.543V12H2.75A1.75 1.75 0 0 1 1 10.25Zm1.75-.25a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h2a.75.75 0 0 1 .75.75v2.19l2.72-2.72a.749.749 0 0 1 .53-.22h4.5a.25.25 0 0 0 .25-.25v-7.5a.25.25 0 0 0-.25-.25Z"></path>
+</svg>
+                0 comments
+              </a>
+            </li>
+          <li class="d-inline-block">
+            <a class="Link--muted" href="https://gist.github.com/marczhermo/6850581/stargazers">
+              <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-star">
+    <path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Zm0 2.445L6.615 5.5a.75.75 0 0 1-.564.41l-3.097.45 2.24 2.184a.75.75 0 0 1 .216.664l-.528 3.084 2.769-1.456a.75.75 0 0 1 .698 0l2.77 1.456-.53-3.084a.75.75 0 0 1 .216-.664l2.24-2.183-3.096-.45a.75.75 0 0 1-.564-.41L8 2.694Z"></path>
+</svg>
+              0 stars
+            </a>
+          </li>
+        </ul>
+        <div class="flex-order-1 col-lg-7 col-12 d-flex">
+          <div class="d-lg-inline-block d-none v-align-top mt-1">
+              <a class="d-inline-block" data-hovercard-type="user" data-hovercard-url="/users/marczhermo/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://gist.github.com/marczhermo" aria-keyshortcuts="Alt+ArrowUp"><img class=" avatar-user" src="./index_files/1578316" width="30" height="30" alt="@marczhermo"></a>
+          </div>
+          <div class="d-inline-block px-lg-2 px-0">
+            <span>
+                <a data-hovercard-type="user" data-hovercard-url="/users/marczhermo/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://gist.github.com/marczhermo" aria-keyshortcuts="Alt+ArrowUp">marczhermo</a>
+                / <a href="https://gist.github.com/marczhermo/6850581"><strong class="css-truncate-target">index.html</strong></a>
+            </span>
+            <div class="color-fg-muted f6">
+              Created
+              <relative-time tense="past" datetime="2013-10-06T12:38:35+05:30" data-view-component="true" title="Oct 6, 2013, 12:38 PM GMT+5:30"><template shadowrootmode="open">13 years ago</template>October 6, 2013 12:38</relative-time>
+            </div>
+              <span class="f6 color-fg-muted">
+                HTML : index.html
+              </span>
+          </div>
+        </div>
+      </div>
+        <div class="js-gist-file-update-container js-task-list-container">
+  <div id="file-index-html" class="file my-2">
+    
+    <div itemprop="text" class="Box-body p-0 blob-wrapper data type-html  gist-border-0" style="overflow: auto" tabindex="0" role="region" aria-label="index.html content, created by marczhermo on 12:38PM on October 06, 2013.">
+
+        
+<div class="js-blob-code-container blob-code-content">
+
+  <template class="js-file-alert-template"></template>
+<template class="js-line-alert-template"></template>
+
+  <table data-hpc="" class="highlight tab-size js-file-line-container" data-tab-size="4" data-paste-markdown-skip="" data-tagsearch-path="index.html">
+        <tbody><tr>
+          <td id="file-index-html-L1" class="blob-num js-line-number js-blob-rnum" data-line-number="1"></td>
+          <td id="file-index-html-LC1" class="blob-code blob-code-inner js-file-line"><span class="pl-c1">&lt;!DOCTYPE html<span class="pl-kos">&gt;</span></span></td>
+        </tr>
+        <tr>
+          <td id="file-index-html-L2" class="blob-num js-line-number js-blob-rnum" data-line-number="2"></td>
+          <td id="file-index-html-LC2" class="blob-code blob-code-inner js-file-line"><span class="pl-kos">&lt;</span><span class="pl-ent">html</span> <span class="pl-c1">lang</span>="<span class="pl-s">en</span>"<span class="pl-kos">&gt;</span></td>
+        </tr>
+        <tr>
+          <td id="file-index-html-L3" class="blob-num js-line-number js-blob-rnum" data-line-number="3"></td>
+          <td id="file-index-html-LC3" class="blob-code blob-code-inner js-file-line">    <span class="pl-kos">&lt;</span><span class="pl-ent">head</span><span class="pl-kos">&gt;</span></td>
+        </tr>
+        <tr>
+          <td id="file-index-html-L4" class="blob-num js-line-number js-blob-rnum" data-line-number="4"></td>
+          <td id="file-index-html-LC4" class="blob-code blob-code-inner js-file-line">        <span class="pl-kos">&lt;</span><span class="pl-ent">meta</span> <span class="pl-c1">charset</span>="<span class="pl-s">utf-8</span>"<span class="pl-kos">&gt;</span></td>
+        </tr>
+        <tr>
+          <td id="file-index-html-L5" class="blob-num js-line-number js-blob-rnum" data-line-number="5"></td>
+          <td id="file-index-html-LC5" class="blob-code blob-code-inner js-file-line">        <span class="pl-kos">&lt;</span><span class="pl-ent">title</span><span class="pl-kos">&gt;</span>Welcome :)<span class="pl-kos">&lt;/</span><span class="pl-ent">title</span><span class="pl-kos">&gt;</span></td>
+        </tr>
+        <tr>
+          <td id="file-index-html-L6" class="blob-num js-line-number js-blob-rnum" data-line-number="6"></td>
+          <td id="file-index-html-LC6" class="blob-code blob-code-inner js-file-line">        <span class="pl-kos">&lt;</span><span class="pl-ent">style</span><span class="pl-kos">&gt;</span></td>
+        </tr>
+        <tr>
+          <td id="file-index-html-L7" class="blob-num js-line-number js-blob-rnum" data-line-number="7"></td>
+          <td id="file-index-html-LC7" class="blob-code blob-code-inner js-file-line">            ::-moz-selection {</td>
+        </tr>
+        <tr>
+          <td id="file-index-html-L8" class="blob-num js-line-number js-blob-rnum" data-line-number="8"></td>
+          <td id="file-index-html-LC8" class="blob-code blob-code-inner js-file-line">                background: #b3d4fc;</td>
+        </tr>
+        <tr>
+          <td id="file-index-html-L9" class="blob-num js-line-number js-blob-rnum" data-line-number="9"></td>
+          <td id="file-index-html-LC9" class="blob-code blob-code-inner js-file-line">                text-shadow: none;</td>
+        </tr>
+        <tr>
+          <td id="file-index-html-L10" class="blob-num js-line-number js-blob-rnum" data-line-number="10"></td>
+          <td id="file-index-html-LC10" class="blob-code blob-code-inner js-file-line">            }</td>
+        </tr>
+  </tbody></table>
+</div>
+
+
+    </div>
+
+  </div>
+</div>
+
+    </div>
+
+          
+    <div class="gist-snippet">
+      <div class="gist-snippet-meta d-flex flex-lg-row flex-column width-full">
+        <ul class="col-lg-5 col-12 flex-order-2 f6 mt-lg-0 mt-3 mb-lg-0 mb-2 d-flex flex-lg-justify-end">
+          <li class="d-inline-block mr-lg-3 mr-2">
+            <a class="Link--muted" href="https://gist.github.com/hallidude/4774589">
+              <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code-square">
+    <path d="M0 1.75C0 .784.784 0 1.75 0h12.5C15.216 0 16 .784 16 1.75v12.5A1.75 1.75 0 0 1 14.25 16H1.75A1.75 1.75 0 0 1 0 14.25Zm1.75-.25a.25.25 0 0 0-.25.25v12.5c0 .138.112.25.25.25h12.5a.25.25 0 0 0 .25-.25V1.75a.25.25 0 0 0-.25-.25Zm7.47 3.97a.75.75 0 0 1 1.06 0l2 2a.75.75 0 0 1 0 1.06l-2 2a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L10.69 8 9.22 6.53a.75.75 0 0 1 0-1.06ZM6.78 6.53 5.31 8l1.47 1.47a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215l-2-2a.75.75 0 0 1 0-1.06l2-2a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042Z"></path>
+</svg>
+              1 file
+            </a>
+          </li>
+          <li class="d-inline-block mr-lg-3 mr-2">
+            <a class="Link--muted" href="https://gist.github.com/hallidude/4774589/forks">
+              <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-repo-forked">
+    <path d="M5 5.372v.878c0 .414.336.75.75.75h4.5a.75.75 0 0 0 .75-.75v-.878a2.25 2.25 0 1 1 1.5 0v.878a2.25 2.25 0 0 1-2.25 2.25h-1.5v2.128a2.251 2.251 0 1 1-1.5 0V8.5h-1.5A2.25 2.25 0 0 1 3.5 6.25v-.878a2.25 2.25 0 1 1 1.5 0ZM5 3.25a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Zm6.75.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm-3 8.75a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Z"></path>
+</svg>
+              0 forks
+            </a>
+          </li>
+            <li class="d-inline-block mr-lg-3 mr-2">
+              <a class="Link--muted" href="https://gist.github.com/hallidude/4774589#comments">
+                <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-comment">
+    <path d="M1 2.75C1 1.784 1.784 1 2.75 1h10.5c.966 0 1.75.784 1.75 1.75v7.5A1.75 1.75 0 0 1 13.25 12H9.06l-2.573 2.573A1.458 1.458 0 0 1 4 13.543V12H2.75A1.75 1.75 0 0 1 1 10.25Zm1.75-.25a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h2a.75.75 0 0 1 .75.75v2.19l2.72-2.72a.749.749 0 0 1 .53-.22h4.5a.25.25 0 0 0 .25-.25v-7.5a.25.25 0 0 0-.25-.25Z"></path>
+</svg>
+                0 comments
+              </a>
+            </li>
+          <li class="d-inline-block">
+            <a class="Link--muted" href="https://gist.github.com/hallidude/4774589/stargazers">
+              <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-star">
+    <path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Zm0 2.445L6.615 5.5a.75.75 0 0 1-.564.41l-3.097.45 2.24 2.184a.75.75 0 0 1 .216.664l-.528 3.084 2.769-1.456a.75.75 0 0 1 .698 0l2.77 1.456-.53-3.084a.75.75 0 0 1 .216-.664l2.24-2.183-3.096-.45a.75.75 0 0 1-.564-.41L8 2.694Z"></path>
+</svg>
+              0 stars
+            </a>
+          </li>
+        </ul>
+        <div class="flex-order-1 col-lg-7 col-12 d-flex">
+          <div class="d-lg-inline-block d-none v-align-top mt-1">
+              <a class="d-inline-block" data-hovercard-type="user" data-hovercard-url="/users/hallidude/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://gist.github.com/hallidude" aria-keyshortcuts="Alt+ArrowUp"><img class=" avatar-user" src="./index_files/3579610" width="30" height="30" alt="@hallidude"></a>
+          </div>
+          <div class="d-inline-block px-lg-2 px-0">
+            <span>
+                <a data-hovercard-type="user" data-hovercard-url="/users/hallidude/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://gist.github.com/hallidude" aria-keyshortcuts="Alt+ArrowUp">hallidude</a>
+                / <a href="https://gist.github.com/hallidude/4774589"><strong class="css-truncate-target">index.html</strong></a>
+            </span>
+            <div class="color-fg-muted f6">
+              Last active
+              <relative-time tense="past" datetime="2015-12-12T18:18:53+05:30" data-view-component="true" title="Dec 12, 2015, 6:18 PM GMT+5:30"><template shadowrootmode="open">11 years ago</template>December 12, 2015 18:18</relative-time>
+            </div>
+              <span class="f6 color-fg-muted">
+                index.html
+              </span>
+          </div>
+        </div>
+      </div>
+        <div class="js-gist-file-update-container js-task-list-container">
+  <div id="file-index-html" class="file my-2">
+    
+    <div itemprop="text" class="Box-body p-0 blob-wrapper data type-html  gist-border-0" style="overflow: auto" tabindex="0" role="region" aria-label="index.html content, created by hallidude on 05:14AM on February 13, 2013.">
+
+        
+<div class="js-blob-code-container blob-code-content">
+
+  <template class="js-file-alert-template"></template>
+<template class="js-line-alert-template"></template>
+
+  <table data-hpc="" class="highlight tab-size js-file-line-container" data-tab-size="4" data-paste-markdown-skip="" data-tagsearch-path="index.html">
+        <tbody><tr>
+          <td id="file-index-html-L1" class="blob-num js-line-number js-blob-rnum" data-line-number="1"></td>
+          <td id="file-index-html-LC1" class="blob-code blob-code-inner js-file-line"><span class="pl-c1">&lt;!DOCTYPE html<span class="pl-kos">&gt;</span></span></td>
+        </tr>
+        <tr>
+          <td id="file-index-html-L2" class="blob-num js-line-number js-blob-rnum" data-line-number="2"></td>
+          <td id="file-index-html-LC2" class="blob-code blob-code-inner js-file-line"><span class="pl-kos">&lt;</span><span class="pl-ent">meta</span> <span class="pl-c1">charset</span>="<span class="pl-s">utf-8</span>"<span class="pl-kos">&gt;</span></td>
+        </tr>
+        <tr>
+          <td id="file-index-html-L3" class="blob-num js-line-number js-blob-rnum" data-line-number="3"></td>
+          <td id="file-index-html-LC3" class="blob-code blob-code-inner js-file-line"><span class="pl-kos">&lt;</span><span class="pl-ent">link</span> <span class="pl-c1">rel</span>="<span class="pl-s">stylesheet</span>" <span class="pl-c1">href</span>="<span class="pl-s">http://cmx.io/v/0.1/cmx.css</span>"<span class="pl-kos">/&gt;</span></td>
+        </tr>
+        <tr>
+          <td id="file-index-html-L4" class="blob-num js-line-number js-blob-rnum" data-line-number="4"></td>
+          <td id="file-index-html-LC4" class="blob-code blob-code-inner js-file-line"><span class="pl-kos">&lt;</span><span class="pl-ent">script</span> <span class="pl-c1">src</span>="<span class="pl-s">http://cmx.io/v/0.1/cmx.js</span>"<span class="pl-kos">&gt;</span><span class="pl-kos">&lt;/</span><span class="pl-ent">script</span><span class="pl-kos">&gt;</span></td>
+        </tr>
+        <tr>
+          <td id="file-index-html-L5" class="blob-num js-line-number js-blob-rnum" data-line-number="5"></td>
+          <td id="file-index-html-LC5" class="blob-code blob-code-inner js-file-line"><span class="pl-kos">&lt;</span><span class="pl-ent">style</span><span class="pl-kos">&gt;</span>.<span class="pl-c1">cmx-user-scene4</span> .<span class="pl-c1">cmx-text-border</span> .<span class="pl-c1">cmx-path</span> {<span class="pl-c1">stroke</span><span class="pl-kos">:</span> orange}<span class="pl-kos">&lt;/</span><span class="pl-ent">style</span><span class="pl-kos">&gt;</span></td>
+        </tr>
+        <tr>
+          <td id="file-index-html-L6" class="blob-num js-line-number js-blob-rnum" data-line-number="6"></td>
+          <td id="file-index-html-LC6" class="blob-code blob-code-inner js-file-line"><span class="pl-kos">&lt;</span><span class="pl-ent">body</span><span class="pl-kos">&gt;</span></td>
+        </tr>
+        <tr>
+          <td id="file-index-html-L7" class="blob-num js-line-number js-blob-rnum" data-line-number="7"></td>
+          <td id="file-index-html-LC7" class="blob-code blob-code-inner js-file-line">  <span class="pl-kos">&lt;</span><span class="pl-ent">div</span> <span class="pl-c1">style</span>="<span class="pl-s">max-width:900px; -webkit-transform:rotate(0deg);</span>"<span class="pl-kos">&gt;</span></td>
+        </tr>
+        <tr>
+          <td id="file-index-html-L8" class="blob-num js-line-number js-blob-rnum" data-line-number="8"></td>
+          <td id="file-index-html-LC8" class="blob-code blob-code-inner js-file-line">
+</td>
+        </tr>
+        <tr>
+          <td id="file-index-html-L9" class="blob-num js-line-number js-blob-rnum" data-line-number="9"></td>
+          <td id="file-index-html-LC9" class="blob-code blob-code-inner js-file-line">    <span class="pl-kos">&lt;</span><span class="pl-ent">scene</span> <span class="pl-c1">id</span>="<span class="pl-s">scene1</span>"<span class="pl-kos">&gt;</span></td>
+        </tr>
+        <tr>
+          <td id="file-index-html-L10" class="blob-num js-line-number js-blob-rnum" data-line-number="10"></td>
+          <td id="file-index-html-LC10" class="blob-code blob-code-inner js-file-line">      <span class="pl-kos">&lt;</span><span class="pl-ent">label</span> <span class="pl-c1">t</span>="<span class="pl-s">translate(0,346)</span>"<span class="pl-kos">&gt;</span></td>
+        </tr>
+  </tbody></table>
+</div>
+
+
+    </div>
+
+  </div>
+</div>
+
+    </div>
+
+          
+    <div class="gist-snippet">
+      <div class="gist-snippet-meta d-flex flex-lg-row flex-column width-full">
+        <ul class="col-lg-5 col-12 flex-order-2 f6 mt-lg-0 mt-3 mb-lg-0 mb-2 d-flex flex-lg-justify-end">
+          <li class="d-inline-block mr-lg-3 mr-2">
+            <a class="Link--muted" href="https://gist.github.com/diim0010/5945500">
+              <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code-square">
+    <path d="M0 1.75C0 .784.784 0 1.75 0h12.5C15.216 0 16 .784 16 1.75v12.5A1.75 1.75 0 0 1 14.25 16H1.75A1.75 1.75 0 0 1 0 14.25Zm1.75-.25a.25.25 0 0 0-.25.25v12.5c0 .138.112.25.25.25h12.5a.25.25 0 0 0 .25-.25V1.75a.25.25 0 0 0-.25-.25Zm7.47 3.97a.75.75 0 0 1 1.06 0l2 2a.75.75 0 0 1 0 1.06l-2 2a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L10.69 8 9.22 6.53a.75.75 0 0 1 0-1.06ZM6.78 6.53 5.31 8l1.47 1.47a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215l-2-2a.75.75 0 0 1 0-1.06l2-2a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042Z"></path>
+</svg>
+              1 file
+            </a>
+          </li>
+          <li class="d-inline-block mr-lg-3 mr-2">
+            <a class="Link--muted" href="https://gist.github.com/diim0010/5945500/forks">
+              <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-repo-forked">
+    <path d="M5 5.372v.878c0 .414.336.75.75.75h4.5a.75.75 0 0 0 .75-.75v-.878a2.25 2.25 0 1 1 1.5 0v.878a2.25 2.25 0 0 1-2.25 2.25h-1.5v2.128a2.251 2.251 0 1 1-1.5 0V8.5h-1.5A2.25 2.25 0 0 1 3.5 6.25v-.878a2.25 2.25 0 1 1 1.5 0ZM5 3.25a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Zm6.75.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm-3 8.75a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Z"></path>
+</svg>
+              0 forks
+            </a>
+          </li>
+            <li class="d-inline-block mr-lg-3 mr-2">
+              <a class="Link--muted" href="https://gist.github.com/diim0010/5945500#comments">
+                <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-comment">
+    <path d="M1 2.75C1 1.784 1.784 1 2.75 1h10.5c.966 0 1.75.784 1.75 1.75v7.5A1.75 1.75 0 0 1 13.25 12H9.06l-2.573 2.573A1.458 1.458 0 0 1 4 13.543V12H2.75A1.75 1.75 0 0 1 1 10.25Zm1.75-.25a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h2a.75.75 0 0 1 .75.75v2.19l2.72-2.72a.749.749 0 0 1 .53-.22h4.5a.25.25 0 0 0 .25-.25v-7.5a.25.25 0 0 0-.25-.25Z"></path>
+</svg>
+                0 comments
+              </a>
+            </li>
+          <li class="d-inline-block">
+            <a class="Link--muted" href="https://gist.github.com/diim0010/5945500/stargazers">
+              <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-star">
+    <path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Zm0 2.445L6.615 5.5a.75.75 0 0 1-.564.41l-3.097.45 2.24 2.184a.75.75 0 0 1 .216.664l-.528 3.084 2.769-1.456a.75.75 0 0 1 .698 0l2.77 1.456-.53-3.084a.75.75 0 0 1 .216-.664l2.24-2.183-3.096-.45a.75.75 0 0 1-.564-.41L8 2.694Z"></path>
+</svg>
+              0 stars
+            </a>
+          </li>
+        </ul>
+        <div class="flex-order-1 col-lg-7 col-12 d-flex">
+          <div class="d-lg-inline-block d-none v-align-top mt-1">
+              <a class="d-inline-block" data-hovercard-type="user" data-hovercard-url="/users/diim0010/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://gist.github.com/diim0010" aria-keyshortcuts="Alt+ArrowUp"><img class=" avatar-user" src="./index_files/4955804" width="30" height="30" alt="@diim0010"></a>
+          </div>
+          <div class="d-inline-block px-lg-2 px-0">
+            <span>
+                <a data-hovercard-type="user" data-hovercard-url="/users/diim0010/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://gist.github.com/diim0010" aria-keyshortcuts="Alt+ArrowUp">diim0010</a>
+                / <a href="https://gist.github.com/diim0010/5945500"><strong class="css-truncate-target">gist:5945500</strong></a>
+            </span>
+            <div class="color-fg-muted f6">
+              Last active
+              <relative-time tense="past" datetime="2015-12-19T16:39:15+05:30" data-view-component="true" title="Dec 19, 2015, 4:39 PM GMT+5:30"><template shadowrootmode="open">11 years ago</template>December 19, 2015 16:39</relative-time>
+            </div>
+              <span class="f6 color-fg-muted">
+                index.html
+              </span>
+          </div>
+        </div>
+      </div>
+        <div class="js-gist-file-update-container js-task-list-container">
+  <div id="file-gistfile1-txt" class="file my-2">
+    
+    <div itemprop="text" class="Box-body p-0 blob-wrapper data type-text  gist-border-0" style="overflow: auto" tabindex="0" role="region" aria-label="gistfile1.txt content, created by diim0010 on 06:05AM on July 08, 2013.">
+
+        
+<div class="js-blob-code-container blob-code-content">
+
+  <template class="js-file-alert-template"></template>
+<template class="js-line-alert-template"></template>
+
+  <table data-hpc="" class="highlight tab-size js-file-line-container" data-tab-size="4" data-paste-markdown-skip="" data-tagsearch-path="gistfile1.txt">
+        <tbody><tr>
+          <td id="file-gistfile1-txt-L1" class="blob-num js-line-number js-blob-rnum" data-line-number="1"></td>
+          <td id="file-gistfile1-txt-LC1" class="blob-code blob-code-inner js-file-line">&lt;!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"&gt;</td>
+        </tr>
+        <tr>
+          <td id="file-gistfile1-txt-L2" class="blob-num js-line-number js-blob-rnum" data-line-number="2"></td>
+          <td id="file-gistfile1-txt-LC2" class="blob-code blob-code-inner js-file-line">&lt;html xmlns="http://www.w3.org/1999/xhtml"&gt;</td>
+        </tr>
+        <tr>
+          <td id="file-gistfile1-txt-L3" class="blob-num js-line-number js-blob-rnum" data-line-number="3"></td>
+          <td id="file-gistfile1-txt-LC3" class="blob-code blob-code-inner js-file-line">&lt;head&gt;</td>
+        </tr>
+        <tr>
+          <td id="file-gistfile1-txt-L4" class="blob-num js-line-number js-blob-rnum" data-line-number="4"></td>
+          <td id="file-gistfile1-txt-LC4" class="blob-code blob-code-inner js-file-line">  &lt;title&gt;Main page&lt;/title&gt;</td>
+        </tr>
+        <tr>
+          <td id="file-gistfile1-txt-L5" class="blob-num js-line-number js-blob-rnum" data-line-number="5"></td>
+          <td id="file-gistfile1-txt-LC5" class="blob-code blob-code-inner js-file-line">	&lt;meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/&gt;</td>
+        </tr>
+        <tr>
+          <td id="file-gistfile1-txt-L6" class="blob-num js-line-number js-blob-rnum" data-line-number="6"></td>
+          <td id="file-gistfile1-txt-LC6" class="blob-code blob-code-inner js-file-line">	&lt;link rel="stylesheet" type="text/css" href="css/style.css"/&gt;</td>
+        </tr>
+        <tr>
+          <td id="file-gistfile1-txt-L7" class="blob-num js-line-number js-blob-rnum" data-line-number="7"></td>
+          <td id="file-gistfile1-txt-LC7" class="blob-code blob-code-inner js-file-line">	&lt;!--[if lt IE 9]&gt;&lt;link rel="stylesheet" type="text/css" href="css/ie.css"/&gt;&lt;/script&gt;&lt;![endif]--&gt;</td>
+        </tr>
+        <tr>
+          <td id="file-gistfile1-txt-L8" class="blob-num js-line-number js-blob-rnum" data-line-number="8"></td>
+          <td id="file-gistfile1-txt-LC8" class="blob-code blob-code-inner js-file-line">	&lt;script type="text/javascript" src="js/jquery.js"&gt;&lt;/script&gt;</td>
+        </tr>
+        <tr>
+          <td id="file-gistfile1-txt-L9" class="blob-num js-line-number js-blob-rnum" data-line-number="9"></td>
+          <td id="file-gistfile1-txt-LC9" class="blob-code blob-code-inner js-file-line">	&lt;script type="text/javascript" src="js/watermark.js"&gt;&lt;/script&gt;</td>
+        </tr>
+        <tr>
+          <td id="file-gistfile1-txt-L10" class="blob-num js-line-number js-blob-rnum" data-line-number="10"></td>
+          <td id="file-gistfile1-txt-LC10" class="blob-code blob-code-inner js-file-line">	&lt;script type="text/javascript" src="js/jquery.jcarousel.min.js"&gt;&lt;/script&gt;</td>
+        </tr>
+  </tbody></table>
+</div>
+
+
+    </div>
+
+  </div>
+</div>
+
+    </div>
+
+          
+    <div class="gist-snippet">
+      <div class="gist-snippet-meta d-flex flex-lg-row flex-column width-full">
+        <ul class="col-lg-5 col-12 flex-order-2 f6 mt-lg-0 mt-3 mb-lg-0 mb-2 d-flex flex-lg-justify-end">
+          <li class="d-inline-block mr-lg-3 mr-2">
+            <a class="Link--muted" href="https://gist.github.com/AttyC/358aa8bf0ad33f92512b">
+              <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code-square">
+    <path d="M0 1.75C0 .784.784 0 1.75 0h12.5C15.216 0 16 .784 16 1.75v12.5A1.75 1.75 0 0 1 14.25 16H1.75A1.75 1.75 0 0 1 0 14.25Zm1.75-.25a.25.25 0 0 0-.25.25v12.5c0 .138.112.25.25.25h12.5a.25.25 0 0 0 .25-.25V1.75a.25.25 0 0 0-.25-.25Zm7.47 3.97a.75.75 0 0 1 1.06 0l2 2a.75.75 0 0 1 0 1.06l-2 2a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L10.69 8 9.22 6.53a.75.75 0 0 1 0-1.06ZM6.78 6.53 5.31 8l1.47 1.47a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215l-2-2a.75.75 0 0 1 0-1.06l2-2a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042Z"></path>
+</svg>
+              2 files
+            </a>
+          </li>
+          <li class="d-inline-block mr-lg-3 mr-2">
+            <a class="Link--muted" href="https://gist.github.com/AttyC/358aa8bf0ad33f92512b/forks">
+              <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-repo-forked">
+    <path d="M5 5.372v.878c0 .414.336.75.75.75h4.5a.75.75 0 0 0 .75-.75v-.878a2.25 2.25 0 1 1 1.5 0v.878a2.25 2.25 0 0 1-2.25 2.25h-1.5v2.128a2.251 2.251 0 1 1-1.5 0V8.5h-1.5A2.25 2.25 0 0 1 3.5 6.25v-.878a2.25 2.25 0 1 1 1.5 0ZM5 3.25a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Zm6.75.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm-3 8.75a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Z"></path>
+</svg>
+              0 forks
+            </a>
+          </li>
+            <li class="d-inline-block mr-lg-3 mr-2">
+              <a class="Link--muted" href="https://gist.github.com/AttyC/358aa8bf0ad33f92512b#comments">
+                <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-comment">
+    <path d="M1 2.75C1 1.784 1.784 1 2.75 1h10.5c.966 0 1.75.784 1.75 1.75v7.5A1.75 1.75 0 0 1 13.25 12H9.06l-2.573 2.573A1.458 1.458 0 0 1 4 13.543V12H2.75A1.75 1.75 0 0 1 1 10.25Zm1.75-.25a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h2a.75.75 0 0 1 .75.75v2.19l2.72-2.72a.749.749 0 0 1 .53-.22h4.5a.25.25 0 0 0 .25-.25v-7.5a.25.25 0 0 0-.25-.25Z"></path>
+</svg>
+                0 comments
+              </a>
+            </li>
+          <li class="d-inline-block">
+            <a class="Link--muted" href="https://gist.github.com/AttyC/358aa8bf0ad33f92512b/stargazers">
+              <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-star">
+    <path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Zm0 2.445L6.615 5.5a.75.75 0 0 1-.564.41l-3.097.45 2.24 2.184a.75.75 0 0 1 .216.664l-.528 3.084 2.769-1.456a.75.75 0 0 1 .698 0l2.77 1.456-.53-3.084a.75.75 0 0 1 .216-.664l2.24-2.183-3.096-.45a.75.75 0 0 1-.564-.41L8 2.694Z"></path>
+</svg>
+              0 stars
+            </a>
+          </li>
+        </ul>
+        <div class="flex-order-1 col-lg-7 col-12 d-flex">
+          <div class="d-lg-inline-block d-none v-align-top mt-1">
+              <a class="d-inline-block" data-hovercard-type="user" data-hovercard-url="/users/AttyC/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://gist.github.com/AttyC" aria-keyshortcuts="Alt+ArrowUp"><img class=" avatar-user" src="./index_files/11736479" width="30" height="30" alt="@AttyC"></a>
+          </div>
+          <div class="d-inline-block px-lg-2 px-0">
+            <span>
+                <a data-hovercard-type="user" data-hovercard-url="/users/AttyC/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://gist.github.com/AttyC" aria-keyshortcuts="Alt+ArrowUp">AttyC</a>
+                / <a href="https://gist.github.com/AttyC/358aa8bf0ad33f92512b"><strong class="css-truncate-target">style.css</strong></a>
+            </span>
+            <div class="color-fg-muted f6">
+              Created
+              <relative-time tense="past" datetime="2015-05-09T13:04:35+05:30" data-view-component="true" title="May 9, 2015, 1:04 PM GMT+5:30"><template shadowrootmode="open">11 years ago</template>May 9, 2015 13:04</relative-time>
+            </div>
+              <span class="f6 color-fg-muted">
+                index.html
+              </span>
+          </div>
+        </div>
+      </div>
+        <div class="js-gist-file-update-container js-task-list-container">
+  <div id="file-gistfile1-txt" class="file my-2">
+    
+    <div itemprop="text" class="Box-body p-0 blob-wrapper data type-text  gist-border-0" style="overflow: auto" tabindex="0" role="region" aria-label="gistfile1.txt content, created by AttyC on 01:04PM on May 09, 2015.">
+
+        
+<div class="js-blob-code-container blob-code-content">
+
+  <template class="js-file-alert-template"></template>
+<template class="js-line-alert-template"></template>
+
+  <table data-hpc="" class="highlight tab-size js-file-line-container" data-tab-size="4" data-paste-markdown-skip="" data-tagsearch-path="gistfile1.txt">
+        <tbody><tr>
+          <td id="file-gistfile1-txt-L1" class="blob-num js-line-number js-blob-rnum" data-line-number="1"></td>
+          <td id="file-gistfile1-txt-LC1" class="blob-code blob-code-inner js-file-line">&lt;!DOCTYPE html&gt;</td>
+        </tr>
+        <tr>
+          <td id="file-gistfile1-txt-L2" class="blob-num js-line-number js-blob-rnum" data-line-number="2"></td>
+          <td id="file-gistfile1-txt-LC2" class="blob-code blob-code-inner js-file-line">&lt;html lang="en"&gt;</td>
+        </tr>
+        <tr>
+          <td id="file-gistfile1-txt-L3" class="blob-num js-line-number js-blob-rnum" data-line-number="3"></td>
+          <td id="file-gistfile1-txt-LC3" class="blob-code blob-code-inner js-file-line">  &lt;head&gt;</td>
+        </tr>
+        <tr>
+          <td id="file-gistfile1-txt-L4" class="blob-num js-line-number js-blob-rnum" data-line-number="4"></td>
+          <td id="file-gistfile1-txt-LC4" class="blob-code blob-code-inner js-file-line">    &lt;meta charset="utf-8"&gt;</td>
+        </tr>
+        <tr>
+          <td id="file-gistfile1-txt-L5" class="blob-num js-line-number js-blob-rnum" data-line-number="5"></td>
+          <td id="file-gistfile1-txt-LC5" class="blob-code blob-code-inner js-file-line">    &lt;title&gt;Atty's Web Portfolio&lt;/title&gt;</td>
+        </tr>
+        <tr>
+          <td id="file-gistfile1-txt-L6" class="blob-num js-line-number js-blob-rnum" data-line-number="6"></td>
+          <td id="file-gistfile1-txt-LC6" class="blob-code blob-code-inner js-file-line">
+</td>
+        </tr>
+        <tr>
+          <td id="file-gistfile1-txt-L7" class="blob-num js-line-number js-blob-rnum" data-line-number="7"></td>
+          <td id="file-gistfile1-txt-LC7" class="blob-code blob-code-inner js-file-line">    &lt;!-- Twitter button --&gt;</td>
+        </tr>
+        <tr>
+          <td id="file-gistfile1-txt-L8" class="blob-num js-line-number js-blob-rnum" data-line-number="8"></td>
+          <td id="file-gistfile1-txt-LC8" class="blob-code blob-code-inner js-file-line">    &lt;script&gt;!function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0],p=/^http:/.test(d.location)?'http':'https';if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src=p+'://platform.twitter.com/widgets.js';fjs.parentNode.insertBefore(js,fjs);}}(document, 'script', 'twitter-wjs');&lt;/script&gt;</td>
+        </tr>
+        <tr>
+          <td id="file-gistfile1-txt-L9" class="blob-num js-line-number js-blob-rnum" data-line-number="9"></td>
+          <td id="file-gistfile1-txt-LC9" class="blob-code blob-code-inner js-file-line">    &lt;!-- /Twitter --&gt;</td>
+        </tr>
+  </tbody></table>
+</div>
+
+
+    </div>
+
+  </div>
+</div>
+
+    </div>
+
+          
+    <div class="gist-snippet">
+      <div class="gist-snippet-meta d-flex flex-lg-row flex-column width-full">
+        <ul class="col-lg-5 col-12 flex-order-2 f6 mt-lg-0 mt-3 mb-lg-0 mb-2 d-flex flex-lg-justify-end">
+          <li class="d-inline-block mr-lg-3 mr-2">
+            <a class="Link--muted" href="https://gist.github.com/chintanparikh/6044149">
+              <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code-square">
+    <path d="M0 1.75C0 .784.784 0 1.75 0h12.5C15.216 0 16 .784 16 1.75v12.5A1.75 1.75 0 0 1 14.25 16H1.75A1.75 1.75 0 0 1 0 14.25Zm1.75-.25a.25.25 0 0 0-.25.25v12.5c0 .138.112.25.25.25h12.5a.25.25 0 0 0 .25-.25V1.75a.25.25 0 0 0-.25-.25Zm7.47 3.97a.75.75 0 0 1 1.06 0l2 2a.75.75 0 0 1 0 1.06l-2 2a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L10.69 8 9.22 6.53a.75.75 0 0 1 0-1.06ZM6.78 6.53 5.31 8l1.47 1.47a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215l-2-2a.75.75 0 0 1 0-1.06l2-2a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042Z"></path>
+</svg>
+              1 file
+            </a>
+          </li>
+          <li class="d-inline-block mr-lg-3 mr-2">
+            <a class="Link--muted" href="https://gist.github.com/chintanparikh/6044149/forks">
+              <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-repo-forked">
+    <path d="M5 5.372v.878c0 .414.336.75.75.75h4.5a.75.75 0 0 0 .75-.75v-.878a2.25 2.25 0 1 1 1.5 0v.878a2.25 2.25 0 0 1-2.25 2.25h-1.5v2.128a2.251 2.251 0 1 1-1.5 0V8.5h-1.5A2.25 2.25 0 0 1 3.5 6.25v-.878a2.25 2.25 0 1 1 1.5 0ZM5 3.25a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Zm6.75.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm-3 8.75a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Z"></path>
+</svg>
+              0 forks
+            </a>
+          </li>
+            <li class="d-inline-block mr-lg-3 mr-2">
+              <a class="Link--muted" href="https://gist.github.com/chintanparikh/6044149#comments">
+                <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-comment">
+    <path d="M1 2.75C1 1.784 1.784 1 2.75 1h10.5c.966 0 1.75.784 1.75 1.75v7.5A1.75 1.75 0 0 1 13.25 12H9.06l-2.573 2.573A1.458 1.458 0 0 1 4 13.543V12H2.75A1.75 1.75 0 0 1 1 10.25Zm1.75-.25a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h2a.75.75 0 0 1 .75.75v2.19l2.72-2.72a.749.749 0 0 1 .53-.22h4.5a.25.25 0 0 0 .25-.25v-7.5a.25.25 0 0 0-.25-.25Z"></path>
+</svg>
+                0 comments
+              </a>
+            </li>
+          <li class="d-inline-block">
+            <a class="Link--muted" href="https://gist.github.com/chintanparikh/6044149/stargazers">
+              <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-star">
+    <path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Zm0 2.445L6.615 5.5a.75.75 0 0 1-.564.41l-3.097.45 2.24 2.184a.75.75 0 0 1 .216.664l-.528 3.084 2.769-1.456a.75.75 0 0 1 .698 0l2.77 1.456-.53-3.084a.75.75 0 0 1 .216-.664l2.24-2.183-3.096-.45a.75.75 0 0 1-.564-.41L8 2.694Z"></path>
+</svg>
+              0 stars
+            </a>
+          </li>
+        </ul>
+        <div class="flex-order-1 col-lg-7 col-12 d-flex">
+          <div class="d-lg-inline-block d-none v-align-top mt-1">
+              <a class="d-inline-block" data-hovercard-type="user" data-hovercard-url="/users/chintanparikh/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://gist.github.com/chintanparikh" aria-keyshortcuts="Alt+ArrowUp"><img class=" avatar-user" src="./index_files/866842" width="30" height="30" alt="@chintanparikh"></a>
+          </div>
+          <div class="d-inline-block px-lg-2 px-0">
+            <span>
+                <a data-hovercard-type="user" data-hovercard-url="/users/chintanparikh/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://gist.github.com/chintanparikh" aria-keyshortcuts="Alt+ArrowUp">chintanparikh</a>
+                / <a href="https://gist.github.com/chintanparikh/6044149"><strong class="css-truncate-target">index.html</strong></a>
+            </span>
+            <div class="color-fg-muted f6">
+              Created
+              <relative-time tense="past" datetime="2013-07-20T12:40:58+05:30" data-view-component="true" title="Jul 20, 2013, 12:40 PM GMT+5:30"><template shadowrootmode="open">13 years ago</template>July 20, 2013 12:40</relative-time>
+            </div>
+              <span class="f6 color-fg-muted">
+                index.html
+              </span>
+          </div>
+        </div>
+      </div>
+        <div class="js-gist-file-update-container js-task-list-container">
+  <div id="file-index-html" class="file my-2">
+    
+    <div itemprop="text" class="Box-body p-0 blob-wrapper data type-html  gist-border-0" style="overflow: auto" tabindex="0" role="region" aria-label="index.html content, created by chintanparikh on 12:40PM on July 20, 2013.">
+
+        
+<div class="js-blob-code-container blob-code-content">
+
+  <template class="js-file-alert-template"></template>
+<template class="js-line-alert-template"></template>
+
+  <table data-hpc="" class="highlight tab-size js-file-line-container" data-tab-size="4" data-paste-markdown-skip="" data-tagsearch-path="index.html">
+        <tbody><tr>
+          <td id="file-index-html-L1" class="blob-num js-line-number js-blob-rnum" data-line-number="1"></td>
+          <td id="file-index-html-LC1" class="blob-code blob-code-inner js-file-line"><span class="pl-c1">&lt;!doctype html<span class="pl-kos">&gt;</span></span></td>
+        </tr>
+        <tr>
+          <td id="file-index-html-L2" class="blob-num js-line-number js-blob-rnum" data-line-number="2"></td>
+          <td id="file-index-html-LC2" class="blob-code blob-code-inner js-file-line"><span class="pl-kos">&lt;</span><span class="pl-ent">html</span><span class="pl-kos">&gt;</span></td>
+        </tr>
+        <tr>
+          <td id="file-index-html-L3" class="blob-num js-line-number js-blob-rnum" data-line-number="3"></td>
+          <td id="file-index-html-LC3" class="blob-code blob-code-inner js-file-line">	<span class="pl-kos">&lt;</span><span class="pl-ent">head</span><span class="pl-kos">&gt;</span></td>
+        </tr>
+        <tr>
+          <td id="file-index-html-L4" class="blob-num js-line-number js-blob-rnum" data-line-number="4"></td>
+          <td id="file-index-html-LC4" class="blob-code blob-code-inner js-file-line">		<span class="pl-kos">&lt;</span><span class="pl-ent">title</span><span class="pl-kos">&gt;</span>Tinder Data Mining<span class="pl-kos">&lt;/</span><span class="pl-ent">title</span><span class="pl-kos">&gt;</span></td>
+        </tr>
+        <tr>
+          <td id="file-index-html-L5" class="blob-num js-line-number js-blob-rnum" data-line-number="5"></td>
+          <td id="file-index-html-LC5" class="blob-code blob-code-inner js-file-line">		<span class="pl-kos">&lt;</span><span class="pl-ent">script</span> <span class="pl-c1">src</span>="<span class="pl-s">http://ajax.googleapis.com/ajax/libs/jquery/1.8.1/jquery.min.js</span>"<span class="pl-kos">&gt;</span><span class="pl-kos">&lt;/</span><span class="pl-ent">script</span><span class="pl-kos">&gt;</span></td>
+        </tr>
+        <tr>
+          <td id="file-index-html-L6" class="blob-num js-line-number js-blob-rnum" data-line-number="6"></td>
+          <td id="file-index-html-LC6" class="blob-code blob-code-inner js-file-line">		<span class="pl-kos">&lt;</span><span class="pl-ent">script</span> <span class="pl-c1">src</span>="<span class="pl-s">js/tinder.js</span>"<span class="pl-kos">&gt;</span><span class="pl-kos">&lt;/</span><span class="pl-ent">script</span><span class="pl-kos">&gt;</span></td>
+        </tr>
+        <tr>
+          <td id="file-index-html-L7" class="blob-num js-line-number js-blob-rnum" data-line-number="7"></td>
+          <td id="file-index-html-LC7" class="blob-code blob-code-inner js-file-line">	<span class="pl-kos">&lt;/</span><span class="pl-ent">head</span><span class="pl-kos">&gt;</span></td>
+        </tr>
+        <tr>
+          <td id="file-index-html-L8" class="blob-num js-line-number js-blob-rnum" data-line-number="8"></td>
+          <td id="file-index-html-LC8" class="blob-code blob-code-inner js-file-line">	<span class="pl-kos">&lt;</span><span class="pl-ent">body</span><span class="pl-kos">&gt;</span></td>
+        </tr>
+        <tr>
+          <td id="file-index-html-L9" class="blob-num js-line-number js-blob-rnum" data-line-number="9"></td>
+          <td id="file-index-html-LC9" class="blob-code blob-code-inner js-file-line">		<span class="pl-kos">&lt;</span><span class="pl-ent">div</span> <span class="pl-c1">id</span>="<span class="pl-s">fb-root</span>"<span class="pl-kos">&gt;</span><span class="pl-kos">&lt;/</span><span class="pl-ent">div</span><span class="pl-kos">&gt;</span></td>
+        </tr>
+        <tr>
+          <td id="file-index-html-L10" class="blob-num js-line-number js-blob-rnum" data-line-number="10"></td>
+          <td id="file-index-html-LC10" class="blob-code blob-code-inner js-file-line">		<span class="pl-kos">&lt;</span><span class="pl-ent">script</span><span class="pl-kos">&gt;</span></td>
+        </tr>
+  </tbody></table>
+</div>
+
+
+    </div>
+
+  </div>
+</div>
+
+    </div>
+
+          
+    <div class="gist-snippet">
+      <div class="gist-snippet-meta d-flex flex-lg-row flex-column width-full">
+        <ul class="col-lg-5 col-12 flex-order-2 f6 mt-lg-0 mt-3 mb-lg-0 mb-2 d-flex flex-lg-justify-end">
+          <li class="d-inline-block mr-lg-3 mr-2">
+            <a class="Link--muted" href="https://gist.github.com/smcmurtry/7013305">
+              <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code-square">
+    <path d="M0 1.75C0 .784.784 0 1.75 0h12.5C15.216 0 16 .784 16 1.75v12.5A1.75 1.75 0 0 1 14.25 16H1.75A1.75 1.75 0 0 1 0 14.25Zm1.75-.25a.25.25 0 0 0-.25.25v12.5c0 .138.112.25.25.25h12.5a.25.25 0 0 0 .25-.25V1.75a.25.25 0 0 0-.25-.25Zm7.47 3.97a.75.75 0 0 1 1.06 0l2 2a.75.75 0 0 1 0 1.06l-2 2a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L10.69 8 9.22 6.53a.75.75 0 0 1 0-1.06ZM6.78 6.53 5.31 8l1.47 1.47a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215l-2-2a.75.75 0 0 1 0-1.06l2-2a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042Z"></path>
+</svg>
+              1 file
+            </a>
+          </li>
+          <li class="d-inline-block mr-lg-3 mr-2">
+            <a class="Link--muted" href="https://gist.github.com/smcmurtry/7013305/forks">
+              <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-repo-forked">
+    <path d="M5 5.372v.878c0 .414.336.75.75.75h4.5a.75.75 0 0 0 .75-.75v-.878a2.25 2.25 0 1 1 1.5 0v.878a2.25 2.25 0 0 1-2.25 2.25h-1.5v2.128a2.251 2.251 0 1 1-1.5 0V8.5h-1.5A2.25 2.25 0 0 1 3.5 6.25v-.878a2.25 2.25 0 1 1 1.5 0ZM5 3.25a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Zm6.75.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm-3 8.75a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Z"></path>
+</svg>
+              0 forks
+            </a>
+          </li>
+            <li class="d-inline-block mr-lg-3 mr-2">
+              <a class="Link--muted" href="https://gist.github.com/smcmurtry/7013305#comments">
+                <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-comment">
+    <path d="M1 2.75C1 1.784 1.784 1 2.75 1h10.5c.966 0 1.75.784 1.75 1.75v7.5A1.75 1.75 0 0 1 13.25 12H9.06l-2.573 2.573A1.458 1.458 0 0 1 4 13.543V12H2.75A1.75 1.75 0 0 1 1 10.25Zm1.75-.25a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h2a.75.75 0 0 1 .75.75v2.19l2.72-2.72a.749.749 0 0 1 .53-.22h4.5a.25.25 0 0 0 .25-.25v-7.5a.25.25 0 0 0-.25-.25Z"></path>
+</svg>
+                0 comments
+              </a>
+            </li>
+          <li class="d-inline-block">
+            <a class="Link--muted" href="https://gist.github.com/smcmurtry/7013305/stargazers">
+              <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-star">
+    <path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Zm0 2.445L6.615 5.5a.75.75 0 0 1-.564.41l-3.097.45 2.24 2.184a.75.75 0 0 1 .216.664l-.528 3.084 2.769-1.456a.75.75 0 0 1 .698 0l2.77 1.456-.53-3.084a.75.75 0 0 1 .216-.664l2.24-2.183-3.096-.45a.75.75 0 0 1-.564-.41L8 2.694Z"></path>
+</svg>
+              0 stars
+            </a>
+          </li>
+        </ul>
+        <div class="flex-order-1 col-lg-7 col-12 d-flex">
+          <div class="d-lg-inline-block d-none v-align-top mt-1">
+              <a class="d-inline-block" data-hovercard-type="user" data-hovercard-url="/users/smcmurtry/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://gist.github.com/smcmurtry" aria-keyshortcuts="Alt+ArrowUp"><img class=" avatar-user" src="./index_files/5498428" width="30" height="30" alt="@smcmurtry"></a>
+          </div>
+          <div class="d-inline-block px-lg-2 px-0">
+            <span>
+                <a data-hovercard-type="user" data-hovercard-url="/users/smcmurtry/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://gist.github.com/smcmurtry" aria-keyshortcuts="Alt+ArrowUp">smcmurtry</a>
+                / <a href="https://gist.github.com/smcmurtry/7013305"><strong class="css-truncate-target">index.html</strong></a>
+            </span>
+            <div class="color-fg-muted f6">
+              Last active
+              <relative-time tense="past" datetime="2015-12-25T22:59:12+05:30" data-view-component="true" title="Dec 25, 2015, 10:59 PM GMT+5:30"><template shadowrootmode="open">11 years ago</template>December 25, 2015 22:59</relative-time>
+            </div>
+              <span class="f6 color-fg-muted">
+                index.html
+              </span>
+          </div>
+        </div>
+      </div>
+        <div class="js-gist-file-update-container js-task-list-container">
+  <div id="file-index-html" class="file my-2">
+    
+    <div itemprop="text" class="Box-body p-0 blob-wrapper data type-html  gist-border-0" style="overflow: auto" tabindex="0" role="region" aria-label="index.html content, created by smcmurtry on 12:53AM on October 17, 2013.">
+
+        
+<div class="js-blob-code-container blob-code-content">
+
+  <template class="js-file-alert-template"></template>
+<template class="js-line-alert-template"></template>
+
+  <table data-hpc="" class="highlight tab-size js-file-line-container" data-tab-size="4" data-paste-markdown-skip="" data-tagsearch-path="index.html">
+        <tbody><tr>
+          <td id="file-index-html-L1" class="blob-num js-line-number js-blob-rnum" data-line-number="1"></td>
+          <td id="file-index-html-LC1" class="blob-code blob-code-inner js-file-line">&lt;!DOCTYPE html&gt;</td>
+        </tr>
+        <tr>
+          <td id="file-index-html-L2" class="blob-num js-line-number js-blob-rnum" data-line-number="2"></td>
+          <td id="file-index-html-LC2" class="blob-code blob-code-inner js-file-line">&lt;meta charset="utf-8"&gt;</td>
+        </tr>
+        <tr>
+          <td id="file-index-html-L3" class="blob-num js-line-number js-blob-rnum" data-line-number="3"></td>
+          <td id="file-index-html-LC3" class="blob-code blob-code-inner js-file-line">&lt;style&gt;</td>
+        </tr>
+        <tr>
+          <td id="file-index-html-L4" class="blob-num js-line-number js-blob-rnum" data-line-number="4"></td>
+          <td id="file-index-html-LC4" class="blob-code blob-code-inner js-file-line">
+</td>
+        </tr>
+        <tr>
+          <td id="file-index-html-L5" class="blob-num js-line-number js-blob-rnum" data-line-number="5"></td>
+          <td id="file-index-html-LC5" class="blob-code blob-code-inner js-file-line">body {</td>
+        </tr>
+        <tr>
+          <td id="file-index-html-L6" class="blob-num js-line-number js-blob-rnum" data-line-number="6"></td>
+          <td id="file-index-html-LC6" class="blob-code blob-code-inner js-file-line">  font: 15px sans-serif;</td>
+        </tr>
+        <tr>
+          <td id="file-index-html-L7" class="blob-num js-line-number js-blob-rnum" data-line-number="7"></td>
+          <td id="file-index-html-LC7" class="blob-code blob-code-inner js-file-line">}</td>
+        </tr>
+        <tr>
+          <td id="file-index-html-L8" class="blob-num js-line-number js-blob-rnum" data-line-number="8"></td>
+          <td id="file-index-html-LC8" class="blob-code blob-code-inner js-file-line">
+</td>
+        </tr>
+        <tr>
+          <td id="file-index-html-L9" class="blob-num js-line-number js-blob-rnum" data-line-number="9"></td>
+          <td id="file-index-html-LC9" class="blob-code blob-code-inner js-file-line">.x.axis path {</td>
+        </tr>
+        <tr>
+          <td id="file-index-html-L10" class="blob-num js-line-number js-blob-rnum" data-line-number="10"></td>
+          <td id="file-index-html-LC10" class="blob-code blob-code-inner js-file-line">  display: none;</td>
+        </tr>
+  </tbody></table>
+</div>
+
+
+    </div>
+
+  </div>
+</div>
+
+    </div>
+
+          
+    <div class="gist-snippet">
+      <div class="gist-snippet-meta d-flex flex-lg-row flex-column width-full">
+        <ul class="col-lg-5 col-12 flex-order-2 f6 mt-lg-0 mt-3 mb-lg-0 mb-2 d-flex flex-lg-justify-end">
+          <li class="d-inline-block mr-lg-3 mr-2">
+            <a class="Link--muted" href="https://gist.github.com/yanping/1481016">
+              <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code-square">
+    <path d="M0 1.75C0 .784.784 0 1.75 0h12.5C15.216 0 16 .784 16 1.75v12.5A1.75 1.75 0 0 1 14.25 16H1.75A1.75 1.75 0 0 1 0 14.25Zm1.75-.25a.25.25 0 0 0-.25.25v12.5c0 .138.112.25.25.25h12.5a.25.25 0 0 0 .25-.25V1.75a.25.25 0 0 0-.25-.25Zm7.47 3.97a.75.75 0 0 1 1.06 0l2 2a.75.75 0 0 1 0 1.06l-2 2a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L10.69 8 9.22 6.53a.75.75 0 0 1 0-1.06ZM6.78 6.53 5.31 8l1.47 1.47a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215l-2-2a.75.75 0 0 1 0-1.06l2-2a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042Z"></path>
+</svg>
+              1 file
+            </a>
+          </li>
+          <li class="d-inline-block mr-lg-3 mr-2">
+            <a class="Link--muted" href="https://gist.github.com/yanping/1481016/forks">
+              <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-repo-forked">
+    <path d="M5 5.372v.878c0 .414.336.75.75.75h4.5a.75.75 0 0 0 .75-.75v-.878a2.25 2.25 0 1 1 1.5 0v.878a2.25 2.25 0 0 1-2.25 2.25h-1.5v2.128a2.251 2.251 0 1 1-1.5 0V8.5h-1.5A2.25 2.25 0 0 1 3.5 6.25v-.878a2.25 2.25 0 1 1 1.5 0ZM5 3.25a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Zm6.75.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm-3 8.75a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Z"></path>
+</svg>
+              0 forks
+            </a>
+          </li>
+            <li class="d-inline-block mr-lg-3 mr-2">
+              <a class="Link--muted" href="https://gist.github.com/yanping/1481016#comments">
+                <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-comment">
+    <path d="M1 2.75C1 1.784 1.784 1 2.75 1h10.5c.966 0 1.75.784 1.75 1.75v7.5A1.75 1.75 0 0 1 13.25 12H9.06l-2.573 2.573A1.458 1.458 0 0 1 4 13.543V12H2.75A1.75 1.75 0 0 1 1 10.25Zm1.75-.25a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h2a.75.75 0 0 1 .75.75v2.19l2.72-2.72a.749.749 0 0 1 .53-.22h4.5a.25.25 0 0 0 .25-.25v-7.5a.25.25 0 0 0-.25-.25Z"></path>
+</svg>
+                0 comments
+              </a>
+            </li>
+          <li class="d-inline-block">
+            <a class="Link--muted" href="https://gist.github.com/yanping/1481016/stargazers">
+              <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-star">
+    <path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Zm0 2.445L6.615 5.5a.75.75 0 0 1-.564.41l-3.097.45 2.24 2.184a.75.75 0 0 1 .216.664l-.528 3.084 2.769-1.456a.75.75 0 0 1 .698 0l2.77 1.456-.53-3.084a.75.75 0 0 1 .216-.664l2.24-2.183-3.096-.45a.75.75 0 0 1-.564-.41L8 2.694Z"></path>
+</svg>
+              0 stars
+            </a>
+          </li>
+        </ul>
+        <div class="flex-order-1 col-lg-7 col-12 d-flex">
+          <div class="d-lg-inline-block d-none v-align-top mt-1">
+              <a class="d-inline-block" data-hovercard-type="user" data-hovercard-url="/users/yanping/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://gist.github.com/yanping" aria-keyshortcuts="Alt+ArrowUp"><img class=" avatar-user" src="./index_files/1154900" width="30" height="30" alt="@yanping"></a>
+          </div>
+          <div class="d-inline-block px-lg-2 px-0">
+            <span>
+                <a data-hovercard-type="user" data-hovercard-url="/users/yanping/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://gist.github.com/yanping" aria-keyshortcuts="Alt+ArrowUp">yanping</a>
+                / <a href="https://gist.github.com/yanping/1481016"><strong class="css-truncate-target">index.html</strong></a>
+            </span>
+            <div class="color-fg-muted f6">
+              Created
+              <relative-time tense="past" datetime="2011-12-15T18:30:44+05:30" data-view-component="true" title="Dec 15, 2011, 6:30 PM GMT+5:30"><template shadowrootmode="open">15 years ago</template>December 15, 2011 18:30</relative-time>
+            </div>
+              <span class="f6 color-fg-muted">
+                index.html
+              </span>
+          </div>
+        </div>
+      </div>
+        <div class="js-gist-file-update-container js-task-list-container">
+  <div id="file-index-html" class="file my-2">
+    
+    <div itemprop="text" class="Box-body p-0 blob-wrapper data type-html  gist-border-0" style="overflow: auto" tabindex="0" role="region" aria-label="index.html content, created by yanping on 06:30PM on December 15, 2011.">
+
+        
+<div class="js-blob-code-container blob-code-content">
+
+  <template class="js-file-alert-template"></template>
+<template class="js-line-alert-template"></template>
+
+  <table data-hpc="" class="highlight tab-size js-file-line-container" data-tab-size="4" data-paste-markdown-skip="" data-tagsearch-path="index.html">
+        <tbody><tr>
+          <td id="file-index-html-L1" class="blob-num js-line-number js-blob-rnum" data-line-number="1"></td>
+          <td id="file-index-html-LC1" class="blob-code blob-code-inner js-file-line">---</td>
+        </tr>
+        <tr>
+          <td id="file-index-html-L2" class="blob-num js-line-number js-blob-rnum" data-line-number="2"></td>
+          <td id="file-index-html-LC2" class="blob-code blob-code-inner js-file-line">layout: default</td>
+        </tr>
+        <tr>
+          <td id="file-index-html-L3" class="blob-num js-line-number js-blob-rnum" data-line-number="3"></td>
+          <td id="file-index-html-LC3" class="blob-code blob-code-inner js-file-line">title: Portfolio</td>
+        </tr>
+        <tr>
+          <td id="file-index-html-L4" class="blob-num js-line-number js-blob-rnum" data-line-number="4"></td>
+          <td id="file-index-html-LC4" class="blob-code blob-code-inner js-file-line">---</td>
+        </tr>
+        <tr>
+          <td id="file-index-html-L5" class="blob-num js-line-number js-blob-rnum" data-line-number="5"></td>
+          <td id="file-index-html-LC5" class="blob-code blob-code-inner js-file-line"> </td>
+        </tr>
+        <tr>
+          <td id="file-index-html-L6" class="blob-num js-line-number js-blob-rnum" data-line-number="6"></td>
+          <td id="file-index-html-LC6" class="blob-code blob-code-inner js-file-line"><span class="pl-kos">&lt;</span><span class="pl-ent">section</span> <span class="pl-c1">class</span>="<span class="pl-s">content</span>"<span class="pl-kos">&gt;</span></td>
+        </tr>
+        <tr>
+          <td id="file-index-html-L7" class="blob-num js-line-number js-blob-rnum" data-line-number="7"></td>
+          <td id="file-index-html-LC7" class="blob-code blob-code-inner js-file-line">  <span class="pl-kos">&lt;</span><span class="pl-ent">h2</span><span class="pl-kos">&gt;</span>Portfolio<span class="pl-kos">&lt;/</span><span class="pl-ent">h2</span><span class="pl-kos">&gt;</span></td>
+        </tr>
+        <tr>
+          <td id="file-index-html-L8" class="blob-num js-line-number js-blob-rnum" data-line-number="8"></td>
+          <td id="file-index-html-LC8" class="blob-code blob-code-inner js-file-line"> </td>
+        </tr>
+        <tr>
+          <td id="file-index-html-L9" class="blob-num js-line-number js-blob-rnum" data-line-number="9"></td>
+          <td id="file-index-html-LC9" class="blob-code blob-code-inner js-file-line">  <span class="pl-kos">&lt;</span><span class="pl-ent">p</span><span class="pl-kos">&gt;</span>Check out my images below!<span class="pl-kos">&lt;/</span><span class="pl-ent">p</span><span class="pl-kos">&gt;</span></td>
+        </tr>
+        <tr>
+          <td id="file-index-html-L10" class="blob-num js-line-number js-blob-rnum" data-line-number="10"></td>
+          <td id="file-index-html-LC10" class="blob-code blob-code-inner js-file-line"><span class="pl-kos">&lt;/</span><span class="pl-ent">section</span><span class="pl-kos">&gt;</span></td>
+        </tr>
+  </tbody></table>
+</div>
+
+
+    </div>
+
+  </div>
+</div>
+
+    </div>
+
+          
+    <div class="gist-snippet">
+      <div class="gist-snippet-meta d-flex flex-lg-row flex-column width-full">
+        <ul class="col-lg-5 col-12 flex-order-2 f6 mt-lg-0 mt-3 mb-lg-0 mb-2 d-flex flex-lg-justify-end">
+          <li class="d-inline-block mr-lg-3 mr-2">
+            <a class="Link--muted" href="https://gist.github.com/less2z/5530080">
+              <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code-square">
+    <path d="M0 1.75C0 .784.784 0 1.75 0h12.5C15.216 0 16 .784 16 1.75v12.5A1.75 1.75 0 0 1 14.25 16H1.75A1.75 1.75 0 0 1 0 14.25Zm1.75-.25a.25.25 0 0 0-.25.25v12.5c0 .138.112.25.25.25h12.5a.25.25 0 0 0 .25-.25V1.75a.25.25 0 0 0-.25-.25Zm7.47 3.97a.75.75 0 0 1 1.06 0l2 2a.75.75 0 0 1 0 1.06l-2 2a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L10.69 8 9.22 6.53a.75.75 0 0 1 0-1.06ZM6.78 6.53 5.31 8l1.47 1.47a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215l-2-2a.75.75 0 0 1 0-1.06l2-2a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042Z"></path>
+</svg>
+              1 file
+            </a>
+          </li>
+          <li class="d-inline-block mr-lg-3 mr-2">
+            <a class="Link--muted" href="https://gist.github.com/less2z/5530080/forks">
+              <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-repo-forked">
+    <path d="M5 5.372v.878c0 .414.336.75.75.75h4.5a.75.75 0 0 0 .75-.75v-.878a2.25 2.25 0 1 1 1.5 0v.878a2.25 2.25 0 0 1-2.25 2.25h-1.5v2.128a2.251 2.251 0 1 1-1.5 0V8.5h-1.5A2.25 2.25 0 0 1 3.5 6.25v-.878a2.25 2.25 0 1 1 1.5 0ZM5 3.25a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Zm6.75.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm-3 8.75a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Z"></path>
+</svg>
+              0 forks
+            </a>
+          </li>
+            <li class="d-inline-block mr-lg-3 mr-2">
+              <a class="Link--muted" href="https://gist.github.com/less2z/5530080#comments">
+                <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-comment">
+    <path d="M1 2.75C1 1.784 1.784 1 2.75 1h10.5c.966 0 1.75.784 1.75 1.75v7.5A1.75 1.75 0 0 1 13.25 12H9.06l-2.573 2.573A1.458 1.458 0 0 1 4 13.543V12H2.75A1.75 1.75 0 0 1 1 10.25Zm1.75-.25a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h2a.75.75 0 0 1 .75.75v2.19l2.72-2.72a.749.749 0 0 1 .53-.22h4.5a.25.25 0 0 0 .25-.25v-7.5a.25.25 0 0 0-.25-.25Z"></path>
+</svg>
+                0 comments
+              </a>
+            </li>
+          <li class="d-inline-block">
+            <a class="Link--muted" href="https://gist.github.com/less2z/5530080/stargazers">
+              <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-star">
+    <path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Zm0 2.445L6.615 5.5a.75.75 0 0 1-.564.41l-3.097.45 2.24 2.184a.75.75 0 0 1 .216.664l-.528 3.084 2.769-1.456a.75.75 0 0 1 .698 0l2.77 1.456-.53-3.084a.75.75 0 0 1 .216-.664l2.24-2.183-3.096-.45a.75.75 0 0 1-.564-.41L8 2.694Z"></path>
+</svg>
+              0 stars
+            </a>
+          </li>
+        </ul>
+        <div class="flex-order-1 col-lg-7 col-12 d-flex">
+          <div class="d-lg-inline-block d-none v-align-top mt-1">
+              <a class="d-inline-block" data-hovercard-type="user" data-hovercard-url="/users/less2z/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://gist.github.com/less2z" aria-keyshortcuts="Alt+ArrowUp"><img class=" avatar-user" src="./index_files/4360765" width="30" height="30" alt="@less2z"></a>
+          </div>
+          <div class="d-inline-block px-lg-2 px-0">
+            <span>
+                <a data-hovercard-type="user" data-hovercard-url="/users/less2z/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://gist.github.com/less2z" aria-keyshortcuts="Alt+ArrowUp">less2z</a>
+                / <a href="https://gist.github.com/less2z/5530080"><strong class="css-truncate-target">gist:5530080</strong></a>
+            </span>
+            <div class="color-fg-muted f6">
+              Last active
+              <relative-time tense="past" datetime="2015-12-17T07:09:11+05:30" data-view-component="true" title="Dec 17, 2015, 7:09 AM GMT+5:30"><template shadowrootmode="open">11 years ago</template>December 17, 2015 07:09</relative-time>
+            </div>
+              <span class="f6 color-fg-muted">
+                $index.html$
+              </span>
+          </div>
+        </div>
+      </div>
+        <div class="js-gist-file-update-container js-task-list-container">
+  <div id="file-gistfile1-txt" class="file my-2">
+    
+    <div itemprop="text" class="Box-body p-0 blob-wrapper data type-text  gist-border-0" style="overflow: auto" tabindex="0" role="region" aria-label="gistfile1.txt content, created by less2z on 09:03AM on May 07, 2013.">
+
+        
+<div class="js-blob-code-container blob-code-content">
+
+  <template class="js-file-alert-template"></template>
+<template class="js-line-alert-template"></template>
+
+  <table data-hpc="" class="highlight tab-size js-file-line-container" data-tab-size="4" data-paste-markdown-skip="" data-tagsearch-path="gistfile1.txt">
+        <tbody><tr>
+          <td id="file-gistfile1-txt-L1" class="blob-num js-line-number js-blob-rnum" data-line-number="1"></td>
+          <td id="file-gistfile1-txt-LC1" class="blob-code blob-code-inner js-file-line">t</td>
+        </tr>
+  </tbody></table>
+</div>
+
+
+    </div>
+
+  </div>
+</div>
+
+    </div>
+
+          
+    <div class="gist-snippet">
+      <div class="gist-snippet-meta d-flex flex-lg-row flex-column width-full">
+        <ul class="col-lg-5 col-12 flex-order-2 f6 mt-lg-0 mt-3 mb-lg-0 mb-2 d-flex flex-lg-justify-end">
+          <li class="d-inline-block mr-lg-3 mr-2">
+            <a class="Link--muted" href="https://gist.github.com/rpw3/28cd6b2971675e05f875">
+              <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-code-square">
+    <path d="M0 1.75C0 .784.784 0 1.75 0h12.5C15.216 0 16 .784 16 1.75v12.5A1.75 1.75 0 0 1 14.25 16H1.75A1.75 1.75 0 0 1 0 14.25Zm1.75-.25a.25.25 0 0 0-.25.25v12.5c0 .138.112.25.25.25h12.5a.25.25 0 0 0 .25-.25V1.75a.25.25 0 0 0-.25-.25Zm7.47 3.97a.75.75 0 0 1 1.06 0l2 2a.75.75 0 0 1 0 1.06l-2 2a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L10.69 8 9.22 6.53a.75.75 0 0 1 0-1.06ZM6.78 6.53 5.31 8l1.47 1.47a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215l-2-2a.75.75 0 0 1 0-1.06l2-2a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042Z"></path>
+</svg>
+              1 file
+            </a>
+          </li>
+          <li class="d-inline-block mr-lg-3 mr-2">
+            <a class="Link--muted" href="https://gist.github.com/rpw3/28cd6b2971675e05f875/forks">
+              <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-repo-forked">
+    <path d="M5 5.372v.878c0 .414.336.75.75.75h4.5a.75.75 0 0 0 .75-.75v-.878a2.25 2.25 0 1 1 1.5 0v.878a2.25 2.25 0 0 1-2.25 2.25h-1.5v2.128a2.251 2.251 0 1 1-1.5 0V8.5h-1.5A2.25 2.25 0 0 1 3.5 6.25v-.878a2.25 2.25 0 1 1 1.5 0ZM5 3.25a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Zm6.75.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm-3 8.75a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Z"></path>
+</svg>
+              0 forks
+            </a>
+          </li>
+            <li class="d-inline-block mr-lg-3 mr-2">
+              <a class="Link--muted" href="https://gist.github.com/rpw3/28cd6b2971675e05f875#comments">
+                <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-comment">
+    <path d="M1 2.75C1 1.784 1.784 1 2.75 1h10.5c.966 0 1.75.784 1.75 1.75v7.5A1.75 1.75 0 0 1 13.25 12H9.06l-2.573 2.573A1.458 1.458 0 0 1 4 13.543V12H2.75A1.75 1.75 0 0 1 1 10.25Zm1.75-.25a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h2a.75.75 0 0 1 .75.75v2.19l2.72-2.72a.749.749 0 0 1 .53-.22h4.5a.25.25 0 0 0 .25-.25v-7.5a.25.25 0 0 0-.25-.25Z"></path>
+</svg>
+                0 comments
+              </a>
+            </li>
+          <li class="d-inline-block">
+            <a class="Link--muted" href="https://gist.github.com/rpw3/28cd6b2971675e05f875/stargazers">
+              <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-star">
+    <path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Zm0 2.445L6.615 5.5a.75.75 0 0 1-.564.41l-3.097.45 2.24 2.184a.75.75 0 0 1 .216.664l-.528 3.084 2.769-1.456a.75.75 0 0 1 .698 0l2.77 1.456-.53-3.084a.75.75 0 0 1 .216-.664l2.24-2.183-3.096-.45a.75.75 0 0 1-.564-.41L8 2.694Z"></path>
+</svg>
+              0 stars
+            </a>
+          </li>
+        </ul>
+        <div class="flex-order-1 col-lg-7 col-12 d-flex">
+          <div class="d-lg-inline-block d-none v-align-top mt-1">
+              <a class="d-inline-block" data-hovercard-type="user" data-hovercard-url="/users/rpw3/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://gist.github.com/rpw3" aria-keyshortcuts="Alt+ArrowUp"><img class=" avatar-user" src="./index_files/15722231" width="30" height="30" alt="@rpw3"></a>
+          </div>
+          <div class="d-inline-block px-lg-2 px-0">
+            <span>
+                <a data-hovercard-type="user" data-hovercard-url="/users/rpw3/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://gist.github.com/rpw3" aria-keyshortcuts="Alt+ArrowUp">rpw3</a>
+                / <a href="https://gist.github.com/rpw3/28cd6b2971675e05f875"><strong class="css-truncate-target">lesson 12</strong></a>
+            </span>
+            <div class="color-fg-muted f6">
+              Created
+              <relative-time tense="past" datetime="2015-12-20T04:36:33+05:30" data-view-component="true" title="Dec 20, 2015, 4:36 AM GMT+5:30"><template shadowrootmode="open">11 years ago</template>December 20, 2015 04:36</relative-time>
+            </div>
+              <span class="f6 color-fg-muted">
+                index.html
+              </span>
+          </div>
+        </div>
+      </div>
+        <div class="js-gist-file-update-container js-task-list-container">
+  <div id="file-lesson-12" class="file my-2">
+    
+    <div itemprop="text" class="Box-body p-0 blob-wrapper data type-text  gist-border-0" style="overflow: auto" tabindex="0" role="region" aria-label="lesson 12 content, created by rpw3 on 04:36AM on December 20, 2015.">
+
+        
+<div class="js-blob-code-container blob-code-content">
+
+  <template class="js-file-alert-template"></template>
+<template class="js-line-alert-template"></template>
+
+  <table data-hpc="" class="highlight tab-size js-file-line-container" data-tab-size="4" data-paste-markdown-skip="" data-tagsearch-path="lesson 12">
+        <tbody><tr>
+          <td id="file-lesson-12-L1" class="blob-num js-line-number js-blob-rnum" data-line-number="1"></td>
+          <td id="file-lesson-12-LC1" class="blob-code blob-code-inner js-file-line">&lt;!DOCTYPE html&gt;</td>
+        </tr>
+        <tr>
+          <td id="file-lesson-12-L2" class="blob-num js-line-number js-blob-rnum" data-line-number="2"></td>
+          <td id="file-lesson-12-LC2" class="blob-code blob-code-inner js-file-line">&lt;html&gt;</td>
+        </tr>
+        <tr>
+          <td id="file-lesson-12-L3" class="blob-num js-line-number js-blob-rnum" data-line-number="3"></td>
+          <td id="file-lesson-12-LC3" class="blob-code blob-code-inner js-file-line">  &lt;head&gt;</td>
+        </tr>
+        <tr>
+          <td id="file-lesson-12-L4" class="blob-num js-line-number js-blob-rnum" data-line-number="4"></td>
+          <td id="file-lesson-12-LC4" class="blob-code blob-code-inner js-file-line">    &lt;meta charset="utf-8"&gt;</td>
+        </tr>
+        <tr>
+          <td id="file-lesson-12-L5" class="blob-num js-line-number js-blob-rnum" data-line-number="5"></td>
+          <td id="file-lesson-12-LC5" class="blob-code blob-code-inner js-file-line">    &lt;meta http-equiv="X-UA-Compatible" content="IE=edge"&gt;</td>
+        </tr>
+        <tr>
+          <td id="file-lesson-12-L6" class="blob-num js-line-number js-blob-rnum" data-line-number="6"></td>
+          <td id="file-lesson-12-LC6" class="blob-code blob-code-inner js-file-line">    &lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;</td>
+        </tr>
+        <tr>
+          <td id="file-lesson-12-L7" class="blob-num js-line-number js-blob-rnum" data-line-number="7"></td>
+          <td id="file-lesson-12-LC7" class="blob-code blob-code-inner js-file-line">
+</td>
+        </tr>
+        <tr>
+          <td id="file-lesson-12-L8" class="blob-num js-line-number js-blob-rnum" data-line-number="8"></td>
+          <td id="file-lesson-12-LC8" class="blob-code blob-code-inner js-file-line">      &lt;title&gt;Hello World!&lt;/title&gt;</td>
+        </tr>
+        <tr>
+          <td id="file-lesson-12-L9" class="blob-num js-line-number js-blob-rnum" data-line-number="9"></td>
+          <td id="file-lesson-12-LC9" class="blob-code blob-code-inner js-file-line">
+</td>
+        </tr>
+        <tr>
+          <td id="file-lesson-12-L10" class="blob-num js-line-number js-blob-rnum" data-line-number="10"></td>
+          <td id="file-lesson-12-LC10" class="blob-code blob-code-inner js-file-line">    &lt;link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/css/bootstrap.min.css"&gt;</td>
+        </tr>
+  </tbody></table>
+</div>
+
+
+    </div>
+
+  </div>
+</div>
+
+    </div>
+
+
+          <div class="paginate-container">
+            <div role="navigation" aria-label="Pagination" class="pagination"><span class="previous_page disabled" aria-label="Previous page">Previous</span> <em class="current" aria-label="Page 1" aria-current="page" data-total-pages="100">1</em> <a rel="next" aria-label="Page 2" href="https://gist.github.com/search?p=2&amp;q=index.html">2</a> <a aria-label="Page 3" href="https://gist.github.com/search?p=3&amp;q=index.html">3</a> <a aria-label="Page 4" href="https://gist.github.com/search?p=4&amp;q=index.html">4</a> <a aria-label="Page 5" href="https://gist.github.com/search?p=5&amp;q=index.html">5</a> <span class="gap">…</span> <a aria-label="Page 99" href="https://gist.github.com/search?p=99&amp;q=index.html">99</a> <a aria-label="Page 100" href="https://gist.github.com/search?p=100&amp;q=index.html">100</a> <a class="next_page" aria-label="Next page" rel="next" href="https://gist.github.com/search?p=2&amp;q=index.html">Next</a></div>
+          </div>
+      </div>
+    </div>
+
+
+  </div>
+</div><!-- /.container -->
+
+    </main>
+  </div>
+
+  </div>
+
+          <footer class="footer pt-7 pb-6 f6 color-fg-muted color-border-subtle p-responsive" role="contentinfo">
+  <h2 class="sr-only">Footer</h2>
+
+  
+
+
+  <div class="d-flex flex-justify-center flex-items-center flex-column-reverse flex-lg-row flex-wrap flex-lg-nowrap">
+    <div class="d-flex flex-items-center flex-shrink-0 mx-2">
+      <a aria-label="GitHub Homepage" class="footer-octicon mr-2" href="https://github.com/">
+        <svg aria-hidden="true" height="24" viewBox="0 0 24 24" version="1.1" width="24" data-view-component="true" class="octicon octicon-mark-github">
+    <path d="M12 1C5.923 1 1 5.923 1 12c0 4.867 3.149 8.979 7.521 10.436.55.096.756-.233.756-.522 0-.262-.013-1.128-.013-2.049-2.764.509-3.479-.674-3.699-1.292-.124-.317-.66-1.293-1.127-1.554-.385-.207-.936-.715-.014-.729.866-.014 1.485.797 1.691 1.128.99 1.663 2.571 1.196 3.204.907.096-.715.385-1.196.701-1.471-2.448-.275-5.005-1.224-5.005-5.432 0-1.196.426-2.186 1.128-2.956-.111-.275-.496-1.402.11-2.915 0 0 .921-.288 3.024 1.128a10.193 10.193 0 0 1 2.75-.371c.936 0 1.871.123 2.75.371 2.104-1.43 3.025-1.128 3.025-1.128.605 1.513.221 2.64.111 2.915.701.77 1.127 1.747 1.127 2.956 0 4.222-2.571 5.157-5.019 5.432.399.344.743 1.004.743 2.035 0 1.471-.014 2.654-.014 3.025 0 .289.206.632.756.522C19.851 20.979 23 16.854 23 12c0-6.077-4.922-11-11-11Z"></path>
+</svg>
+</a>
+      <span>
+        © 2026 GitHub,&nbsp;Inc.
+      </span>
+    </div>
+
+    <nav aria-label="Footer">
+      <h3 class="sr-only" id="sr-footer-heading">Footer navigation</h3>
+
+      <ul class="list-style-none d-flex flex-justify-center flex-wrap mb-2 mb-lg-0" aria-labelledby="sr-footer-heading">
+
+          <li class="mx-2">
+            <a data-analytics-event="{&quot;category&quot;:&quot;Footer&quot;,&quot;action&quot;:&quot;go to Terms&quot;,&quot;label&quot;:&quot;text:terms&quot;}" href="https://docs.github.com/site-policy/github-terms/github-terms-of-service" data-view-component="true" class="Link--secondary Link">Terms</a>
+          </li>
+
+          <li class="mx-2">
+            <a data-analytics-event="{&quot;category&quot;:&quot;Footer&quot;,&quot;action&quot;:&quot;go to privacy&quot;,&quot;label&quot;:&quot;text:privacy&quot;}" href="https://docs.github.com/site-policy/privacy-policies/github-privacy-statement" data-view-component="true" class="Link--secondary Link">Privacy</a>
+          </li>
+
+          <li class="mx-2">
+            <a data-analytics-event="{&quot;category&quot;:&quot;Footer&quot;,&quot;action&quot;:&quot;go to security&quot;,&quot;label&quot;:&quot;text:security&quot;}" href="https://github.com/security" data-view-component="true" class="Link--secondary Link">Security</a>
+          </li>
+
+          <li class="mx-2">
+            <a data-analytics-event="{&quot;category&quot;:&quot;Footer&quot;,&quot;action&quot;:&quot;go to status&quot;,&quot;label&quot;:&quot;text:status&quot;}" href="https://www.githubstatus.com/" data-view-component="true" class="Link--secondary Link">Status</a>
+          </li>
+
+          <li class="mx-2">
+            <a data-analytics-event="{&quot;category&quot;:&quot;Footer&quot;,&quot;action&quot;:&quot;go to community&quot;,&quot;label&quot;:&quot;text:community&quot;}" href="https://github.community/" data-view-component="true" class="Link--secondary Link">Community</a>
+          </li>
+
+          <li class="mx-2">
+            <a data-analytics-event="{&quot;category&quot;:&quot;Footer&quot;,&quot;action&quot;:&quot;go to docs&quot;,&quot;label&quot;:&quot;text:docs&quot;}" href="https://docs.github.com/" data-view-component="true" class="Link--secondary Link">Docs</a>
+          </li>
+
+          <li class="mx-2">
+            <a data-analytics-event="{&quot;category&quot;:&quot;Footer&quot;,&quot;action&quot;:&quot;go to contact&quot;,&quot;label&quot;:&quot;text:contact&quot;}" href="https://support.github.com/?tags=dotcom-footer" data-view-component="true" class="Link--secondary Link">Contact</a>
+          </li>
+
+          <li class="mx-2">
+  <cookie-consent-link data-catalyst="">
+    <button type="button" class="Link--secondary underline-on-hover border-0 p-0 color-bg-transparent" data-action="click:cookie-consent-link#showConsentManagement" data-analytics-event="{&quot;location&quot;:&quot;footer&quot;,&quot;action&quot;:&quot;cookies&quot;,&quot;context&quot;:&quot;subfooter&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;label&quot;:&quot;cookies_link_subfooter_footer&quot;}">
+       Manage cookies
+    </button>
+  </cookie-consent-link>
+</li>
+
+<li class="mx-2">
+  <cookie-consent-link data-catalyst="">
+    <button type="button" class="Link--secondary underline-on-hover border-0 p-0 color-bg-transparent text-left" data-action="click:cookie-consent-link#showConsentManagement" data-analytics-event="{&quot;location&quot;:&quot;footer&quot;,&quot;action&quot;:&quot;dont_share_info&quot;,&quot;context&quot;:&quot;subfooter&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;label&quot;:&quot;dont_share_info_link_subfooter_footer&quot;}">
+      Do not share my personal information
+    </button>
+  </cookie-consent-link>
+</li>
+
+      </ul>
+    </nav>
+  </div>
+</footer>
+
+
+
+    <ghcc-consent id="ghcc" class="position-fixed bottom-0 left-0" style="z-index: 999999" data-locale="en" data-initial-cookie-consent-allowed="" data-cookie-consent-required="false" data-catalyst=""></ghcc-consent>
+
+
+
+
+  <div id="ajax-error-message" class="ajax-error-message flash flash-error" hidden="">
+    <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-alert">
+    <path d="M6.457 1.047c.659-1.234 2.427-1.234 3.086 0l6.082 11.378A1.75 1.75 0 0 1 14.082 15H1.918a1.75 1.75 0 0 1-1.543-2.575Zm1.763.707a.25.25 0 0 0-.44 0L1.698 13.132a.25.25 0 0 0 .22.368h12.164a.25.25 0 0 0 .22-.368Zm.53 3.996v2.5a.75.75 0 0 1-1.5 0v-2.5a.75.75 0 0 1 1.5 0ZM9 11a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z"></path>
+</svg>
+    <button type="button" class="flash-close js-ajax-error-dismiss" aria-label="Dismiss error">
+      <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-x">
+    <path d="M3.72 3.72a.75.75 0 0 1 1.06 0L8 6.94l3.22-3.22a.749.749 0 0 1 1.275.326.749.749 0 0 1-.215.734L9.06 8l3.22 3.22a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L8 9.06l-3.22 3.22a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042L6.94 8 3.72 4.78a.75.75 0 0 1 0-1.06Z"></path>
+</svg>
+    </button>
+    You can’t perform that action at this time.
+  </div>
+
+    <template id="site-details-dialog"></template>
+
+    <div class="Popover js-hovercard-content position-absolute" style="display: none; outline: none;">
+  <div class="Popover-message Popover-message--bottom-left Popover-message--large Box color-shadow-large" style="width:360px;"></div>
+</div>
+
+    <template id="snippet-clipboard-copy-button"></template>
+<template id="snippet-clipboard-copy-button-unpositioned"></template>
+
+
+    <style>
+      .user-mention[href$="/vsd07371-bot"] {
+        color: var(--color-user-mention-fg);
+        background-color: var(--bgColor-attention-muted, var(--color-attention-subtle));
+        border-radius: 2px;
+        margin-left: -2px;
+        margin-right: -2px;
+      }
+      .user-mention[href$="/vsd07371-bot"]:before,
+      .user-mention[href$="/vsd07371-bot"]:after {
+        content: '';
+        display: inline-block;
+        width: 2px;
+      }
+    </style>
+
+
+    </div>
+    <div id="js-global-screen-reader-notice" class="sr-only mt-n1" aria-live="polite" aria-atomic="true"></div>
+    <div id="js-global-screen-reader-notice-assertive" class="sr-only mt-n1" aria-live="assertive" aria-atomic="true"></div>
+  
+
+
+</body></html>
